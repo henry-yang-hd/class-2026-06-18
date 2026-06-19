@@ -1,0 +1,1249 @@
+group,country,number,position,player,captain,birthdate,age,caps,goals,club,club_association
+Group A,Czech Republic,1,GK,Matěj Kovář,FALSE,2000-05-17,26,20,0,PSV Eindhoven,Royal Dutch Football Association
+Group A,Czech Republic,2,DF,David Zima,FALSE,2000-11-08,25,25,1,Slavia Prague,Football Association of the Czech Republic
+Group A,Czech Republic,3,DF,Tomáš Holeš,FALSE,1993-03-31,33,41,2,Slavia Prague,Football Association of the Czech Republic
+Group A,Czech Republic,4,DF,Robin Hranáč,FALSE,2000-01-29,26,14,1,TSG Hoffenheim,German Football Association
+Group A,Czech Republic,5,DF,Vladimír Coufal,FALSE,1992-08-22,33,62,2,TSG Hoffenheim,German Football Association
+Group A,Czech Republic,6,DF,Štěpán Chaloupek,FALSE,2003-03-08,23,5,0,Slavia Prague,Football Association of the Czech Republic
+Group A,Czech Republic,7,DF,Ladislav Krejčí,TRUE,1999-04-20,27,27,5,Wolverhampton Wanderers,The Football Association
+Group A,Czech Republic,8,MF,Vladimír Darida,FALSE,1990-08-08,35,79,8,Hradec Králové,Football Association of the Czech Republic
+Group A,Czech Republic,9,FW,Adam Hložek,FALSE,2002-07-25,23,43,5,TSG Hoffenheim,German Football Association
+Group A,Czech Republic,10,FW,Patrik Schick,FALSE,1996-01-24,30,53,26,Bayer Leverkusen,German Football Association
+Group A,Czech Republic,11,FW,Jan Kuchta,FALSE,1997-01-08,29,31,3,Sparta Prague,Football Association of the Czech Republic
+Group A,Czech Republic,12,MF,Lukáš Červ,FALSE,2001-04-10,25,17,2,Viktoria Plzeň,Football Association of the Czech Republic
+Group A,Czech Republic,13,FW,Mojmír Chytil,FALSE,1999-04-29,27,22,6,Slavia Prague,Football Association of the Czech Republic
+Group A,Czech Republic,14,DF,David Jurásek,FALSE,2000-08-07,25,18,1,Slavia Prague,Football Association of the Czech Republic
+Group A,Czech Republic,15,FW,Pavel Šulc,FALSE,2000-12-29,25,21,5,Lyon,French Football Federation
+Group A,Czech Republic,16,GK,Jindřich Staněk,FALSE,1996-04-27,30,14,0,Slavia Prague,Football Association of the Czech Republic
+Group A,Czech Republic,17,MF,Lukáš Provod,FALSE,1996-10-23,29,38,3,Slavia Prague,Football Association of the Czech Republic
+Group A,Czech Republic,18,MF,Michal Sadílek,FALSE,1999-05-31,27,35,1,Slavia Prague,Football Association of the Czech Republic
+Group A,Czech Republic,19,FW,Tomáš Chorý,FALSE,1995-01-26,31,22,7,Slavia Prague,Football Association of the Czech Republic
+Group A,Czech Republic,20,DF,Jaroslav Zelený,FALSE,1992-08-20,33,23,0,Sparta Prague,Football Association of the Czech Republic
+Group A,Czech Republic,21,DF,David Douděra,FALSE,1998-05-31,28,17,2,Slavia Prague,Football Association of the Czech Republic
+Group A,Czech Republic,22,MF,Tomáš Souček,FALSE,1995-02-27,31,90,17,West Ham United,The Football Association
+Group A,Czech Republic,23,GK,Lukáš Horníček,FALSE,2002-07-13,23,1,0,Braga,Portuguese Football Federation
+Group A,Czech Republic,24,MF,Alexandr Sojka,FALSE,2003-04-02,23,2,0,Viktoria Plzeň,Football Association of the Czech Republic
+Group A,Czech Republic,25,MF,Hugo Sochůrek,FALSE,2008-06-07,18,1,0,Sparta Prague,Football Association of the Czech Republic
+Group A,Czech Republic,26,FW,Denis Višinský,FALSE,2003-03-21,23,2,1,Viktoria Plzeň,Football Association of the Czech Republic
+Group A,Mexico,1,GK,Raúl Rangel,FALSE,2000-02-25,26,14,0,Guadalajara,Mexican Football Federation
+Group A,Mexico,2,DF,Jorge Sánchez,FALSE,1997-12-10,28,59,3,PAOK,Hellenic Football Federation
+Group A,Mexico,3,DF,César Montes,FALSE,1997-02-24,29,67,4,Lokomotiv Moscow,Russian Football Union
+Group A,Mexico,4,DF,Edson Álvarez,TRUE,1997-10-24,28,98,7,Fenerbahçe,Turkish Football Federation
+Group A,Mexico,5,DF,Johan Vásquez,FALSE,1998-10-22,27,46,3,Genoa,Italian Football Federation
+Group A,Mexico,6,MF,Érik Lira,FALSE,2000-05-08,26,25,0,Cruz Azul,Mexican Football Federation
+Group A,Mexico,7,MF,Luis Romo,FALSE,1995-06-05,31,63,4,Guadalajara,Mexican Football Federation
+Group A,Mexico,8,MF,Álvaro Fidalgo,FALSE,1997-04-09,29,4,0,Real Betis,Royal Spanish Football Federation
+Group A,Mexico,9,FW,Raúl Jiménez,FALSE,1991-05-05,35,124,45,Fulham,The Football Association
+Group A,Mexico,10,FW,Alexis Vega,FALSE,1997-11-25,28,52,7,Toluca,Mexican Football Federation
+Group A,Mexico,11,FW,Santiago Giménez,FALSE,2001-04-18,25,47,6,Milan,Italian Football Federation
+Group A,Mexico,12,GK,Carlos Acevedo,FALSE,1996-04-19,30,7,0,Santos Laguna,Mexican Football Federation
+Group A,Mexico,13,GK,Guillermo Ochoa,FALSE,1985-07-13,40,152,0,AEL Limassol,Cyprus Football Association
+Group A,Mexico,14,FW,Armando González,FALSE,2003-04-20,23,7,1,Guadalajara,Mexican Football Federation
+Group A,Mexico,15,DF,Israel Reyes,FALSE,2000-05-23,26,34,2,América,Mexican Football Federation
+Group A,Mexico,16,FW,Julián Quiñones,FALSE,1997-03-24,29,22,2,Al-Qadsiah,Saudi Arabian Football Federation
+Group A,Mexico,17,MF,Orbelín Pineda,FALSE,1996-03-24,30,92,12,AEK Athens,Hellenic Football Federation
+Group A,Mexico,18,MF,Obed Vargas,FALSE,2005-08-05,20,6,0,Atlético Madrid,Royal Spanish Football Federation
+Group A,Mexico,19,MF,Gilberto Mora,FALSE,2008-10-14,17,8,0,Tijuana,Mexican Football Federation
+Group A,Mexico,20,DF,Mateo Chávez,FALSE,2004-05-12,22,10,0,AZ,Royal Dutch Football Association
+Group A,Mexico,21,FW,César Huerta,FALSE,2000-12-03,25,26,3,Anderlecht,Royal Belgian Football Association
+Group A,Mexico,22,FW,Guillermo Martínez,FALSE,1995-03-15,31,12,3,Pumas UNAM,Mexican Football Federation
+Group A,Mexico,23,DF,Jesús Gallardo,FALSE,1994-08-15,31,121,3,Toluca,Mexican Football Federation
+Group A,Mexico,24,MF,Luis Chávez,FALSE,1996-01-15,30,45,5,Dynamo Moscow,Russian Football Union
+Group A,Mexico,25,FW,Roberto Alvarado,FALSE,1998-09-07,27,67,5,Guadalajara,Mexican Football Federation
+Group A,Mexico,26,MF,Brian Gutiérrez,FALSE,2003-06-17,22,7,2,Guadalajara,Mexican Football Federation
+Group A,South Africa,1,GK,Ronwen Williams,TRUE,1992-01-21,34,62,0,Mamelodi Sundowns,South African Football Association
+Group A,South Africa,2,DF,Thabang Matuludi,FALSE,1999-01-14,27,3,0,Polokwane City,South African Football Association
+Group A,South Africa,3,DF,Khulumani Ndamane,FALSE,2004-02-05,22,5,0,Mamelodi Sundowns,South African Football Association
+Group A,South Africa,4,MF,Teboho Mokoena,FALSE,1997-01-24,29,51,9,Mamelodi Sundowns,South African Football Association
+Group A,South Africa,5,MF,Thalente Mbatha,FALSE,2000-03-06,26,15,3,Orlando Pirates,South African Football Association
+Group A,South Africa,6,DF,Aubrey Modiba,FALSE,1995-07-22,30,44,3,Mamelodi Sundowns,South African Football Association
+Group A,South Africa,7,FW,Oswin Appollis,FALSE,2001-08-25,24,26,8,Orlando Pirates,South African Football Association
+Group A,South Africa,8,FW,Tshepang Moremi,FALSE,2000-10-02,25,10,1,Orlando Pirates,South African Football Association
+Group A,South Africa,9,FW,Lyle Foster,FALSE,2000-09-03,25,27,10,Burnley,The Football Association
+Group A,South Africa,10,FW,Relebohile Mofokeng,FALSE,2004-10-23,21,13,0,Orlando Pirates,South African Football Association
+Group A,South Africa,11,MF,Themba Zwane,FALSE,1989-08-03,36,54,12,Mamelodi Sundowns,South African Football Association
+Group A,South Africa,12,FW,Thapelo Maseko,FALSE,2003-11-11,22,10,1,AEL Limassol,Cyprus Football Association
+Group A,South Africa,13,MF,Sphephelo Sithole,FALSE,1999-03-03,27,28,1,Tondela,Portuguese Football Federation
+Group A,South Africa,14,DF,Mbekezeli Mbokazi,FALSE,2005-09-19,20,10,1,Chicago Fire FC,United States Soccer Federation
+Group A,South Africa,15,FW,Iqraam Rayners,FALSE,1995-12-19,30,14,4,Mamelodi Sundowns,South African Football Association
+Group A,South Africa,16,GK,Sipho Chaine,FALSE,1996-12-14,29,4,0,Orlando Pirates,South African Football Association
+Group A,South Africa,17,FW,Evidence Makgopa,FALSE,2000-06-05,26,26,6,Orlando Pirates,South African Football Association
+Group A,South Africa,18,DF,Samukele Kabini,FALSE,2004-03-15,22,6,0,Molde,Norwegian Football Federation
+Group A,South Africa,19,DF,Nkosinathi Sibisi,FALSE,1995-09-22,30,20,0,Orlando Pirates,South African Football Association
+Group A,South Africa,20,DF,Khuliso Mudau,FALSE,1995-04-26,31,32,1,Mamelodi Sundowns,South African Football Association
+Group A,South Africa,21,DF,Ime Okon,FALSE,2004-02-20,22,8,1,Hannover 96,German Football Association
+Group A,South Africa,22,GK,Ricardo Goss,FALSE,1994-04-02,32,5,0,Siwelele,South African Football Association
+Group A,South Africa,23,MF,Jayden Adams,FALSE,2001-05-05,25,5,0,Mamelodi Sundowns,South African Football Association
+Group A,South Africa,24,DF,Olwethu Makhanya,FALSE,2004-04-30,22,1,0,Philadelphia Union,United States Soccer Federation
+Group A,South Africa,25,FW,Kamogelo Sebelebele,FALSE,2002-07-21,23,3,0,Orlando Pirates,South African Football Association
+Group A,South Africa,26,DF,Bradley Cross,FALSE,2001-01-30,25,1,0,Kaizer Chiefs,South African Football Association
+Group A,South Korea,1,GK,Kim Seung-gyu,FALSE,1990-09-30,35,87,0,FC Tokyo,Japan Football Association
+Group A,South Korea,2,DF,Lee Han-beom,FALSE,2002-06-17,23,8,0,Midtjylland,Danish Football Association
+Group A,South Korea,3,MF,Lee Gi-hyuk,FALSE,2000-07-07,25,3,0,Gangwon FC,Korea Football Association
+Group A,South Korea,4,DF,Kim Min-jae,FALSE,1996-11-15,29,79,4,Bayern Munich,German Football Association
+Group A,South Korea,5,DF,Kim Tae-hyeon,FALSE,2000-09-17,25,7,0,Kashima Antlers,Japan Football Association
+Group A,South Korea,6,MF,Hwang In-beom,FALSE,1996-09-20,29,73,6,Feyenoord,Royal Dutch Football Association
+Group A,South Korea,7,FW,Son Heung-min,TRUE,1992-07-08,33,144,56,Los Angeles FC,United States Soccer Federation
+Group A,South Korea,8,MF,Paik Seung-ho,FALSE,1997-03-17,29,27,3,Birmingham City,The Football Association
+Group A,South Korea,9,FW,Cho Gue-sung,FALSE,1998-01-25,28,44,12,Midtjylland,Danish Football Association
+Group A,South Korea,10,MF,Lee Jae-sung,FALSE,1992-08-10,33,105,15,Mainz 05,German Football Association
+Group A,South Korea,11,MF,Hwang Hee-chan,FALSE,1996-01-26,30,79,17,Wolverhampton Wanderers,The Football Association
+Group A,South Korea,12,GK,Song Bum-keun,FALSE,1997-10-15,28,3,0,Jeonbuk Hyundai Motors,Korea Football Association
+Group A,South Korea,13,DF,Lee Tae-seok,FALSE,2002-07-28,23,15,1,Austria Wien,Austrian Football Association
+Group A,South Korea,14,DF,Cho Wi-je,FALSE,2001-08-25,24,1,0,Jeonbuk Hyundai Motors,Korea Football Association
+Group A,South Korea,15,DF,Kim Moon-hwan,FALSE,1995-08-01,30,35,0,Daejeon Hana Citizen,Korea Football Association
+Group A,South Korea,16,DF,Park Jin-seob,FALSE,1995-10-23,30,14,1,Zhejiang,Chinese Football Association
+Group A,South Korea,17,MF,Bae Jun-ho,FALSE,2003-08-21,22,13,2,Stoke City,The Football Association
+Group A,South Korea,18,FW,Oh Hyeon-gyu,FALSE,2001-04-12,25,27,6,Beşiktaş,Turkish Football Federation
+Group A,South Korea,19,MF,Lee Kang-in,FALSE,2001-02-19,25,47,11,Paris Saint-Germain,French Football Federation
+Group A,South Korea,20,MF,Yang Hyun-jun,FALSE,2002-05-25,24,9,0,Celtic,Scottish Football Association
+Group A,South Korea,21,GK,Jo Hyeon-woo,FALSE,1991-09-25,34,48,0,Ulsan HD,Korea Football Association
+Group A,South Korea,22,DF,Seol Young-woo,FALSE,1998-12-05,27,34,0,Red Star Belgrade,Football Association of Serbia
+Group A,South Korea,23,DF,Jens Castrop,FALSE,2003-07-29,22,7,0,Borussia Mönchengladbach,German Football Association
+Group A,South Korea,24,MF,Kim Jin-gyu,FALSE,1997-02-24,29,22,3,Jeonbuk Hyundai Motors,Korea Football Association
+Group A,South Korea,25,MF,Eom Ji-sung,FALSE,2002-05-09,24,9,2,Swansea City,Football Association of Wales
+Group A,South Korea,26,MF,Lee Dong-gyeong,FALSE,1997-09-20,28,18,4,Ulsan HD,Korea Football Association
+Group B,Bosnia and Herzegovina,1,GK,Nikola Vasilj,FALSE,1995-12-02,30,26,0,FC St. Pauli,German Football Association
+Group B,Bosnia and Herzegovina,2,DF,Nihad Mujakić,FALSE,1998-04-15,28,12,1,Gaziantep,Turkish Football Federation
+Group B,Bosnia and Herzegovina,3,DF,Dennis Hadžikadunić,FALSE,1998-07-09,27,32,0,Sampdoria,Italian Football Federation
+Group B,Bosnia and Herzegovina,4,DF,Tarik Muharemović,FALSE,2003-02-28,23,14,1,Sassuolo,Italian Football Federation
+Group B,Bosnia and Herzegovina,5,DF,Sead Kolašinac,FALSE,1993-06-20,32,65,0,Atalanta,Italian Football Federation
+Group B,Bosnia and Herzegovina,6,MF,Benjamin Tahirović,FALSE,2003-03-03,23,28,2,Brøndby,Danish Football Association
+Group B,Bosnia and Herzegovina,7,DF,Amar Dedić,FALSE,2002-08-18,23,28,1,Benfica,Portuguese Football Federation
+Group B,Bosnia and Herzegovina,8,MF,Armin Gigović,FALSE,2002-04-06,24,20,1,Young Boys,Swiss Football Association
+Group B,Bosnia and Herzegovina,9,FW,Samed Baždar,FALSE,2004-01-31,22,13,1,Jagiellonia Białystok,Polish Football Association
+Group B,Bosnia and Herzegovina,10,FW,Ermedin Demirović,FALSE,1998-03-25,28,40,4,VfB Stuttgart,German Football Association
+Group B,Bosnia and Herzegovina,11,FW,Edin Džeko,TRUE,1986-03-17,40,148,73,Schalke 04,German Football Association
+Group B,Bosnia and Herzegovina,12,GK,Mladen Jurkas,FALSE,2007-10-07,18,0,0,Borac Banja Luka,Football Association of Bosnia and Herzegovina
+Group B,Bosnia and Herzegovina,13,MF,Ivan Bašić,FALSE,2002-04-30,24,17,0,Astana,Kazakhstan Football Federation
+Group B,Bosnia and Herzegovina,14,MF,Ivan Šunjić,FALSE,1996-10-09,29,11,0,Pafos,Cyprus Football Association
+Group B,Bosnia and Herzegovina,15,MF,Amar Memić,FALSE,2001-01-20,25,13,1,Viktoria Plzeň,Football Association of the Czech Republic
+Group B,Bosnia and Herzegovina,16,MF,Amir Hadžiahmetović,FALSE,1997-03-08,29,36,0,Hull City,The Football Association
+Group B,Bosnia and Herzegovina,17,MF,Dženis Burnić,FALSE,1998-05-22,28,20,0,Karlsruher SC,German Football Association
+Group B,Bosnia and Herzegovina,18,DF,Nikola Katić,FALSE,1996-10-10,29,17,2,Schalke 04,German Football Association
+Group B,Bosnia and Herzegovina,19,FW,Kerim Alajbegović,FALSE,2007-09-21,18,10,1,Red Bull Salzburg,Austrian Football Association
+Group B,Bosnia and Herzegovina,20,FW,Esmir Bajraktarević,FALSE,2005-03-10,21,16,1,PSV Eindhoven,Royal Dutch Football Association
+Group B,Bosnia and Herzegovina,21,DF,Stjepan Radeljić,FALSE,1997-09-05,28,5,0,Rijeka,Croatian Football Federation
+Group B,Bosnia and Herzegovina,22,GK,Martin Zlomislić,FALSE,1998-08-16,27,3,0,Rijeka,Croatian Football Federation
+Group B,Bosnia and Herzegovina,23,FW,Haris Tabaković,FALSE,1994-06-20,31,10,4,Borussia Mönchengladbach,German Football Association
+Group B,Bosnia and Herzegovina,24,DF,Arjan Malić,FALSE,2005-08-28,20,8,0,Sturm Graz,Austrian Football Association
+Group B,Bosnia and Herzegovina,25,FW,Jovo Lukić,FALSE,1998-11-28,27,3,0,Universitatea Cluj,Romanian Football Federation
+Group B,Bosnia and Herzegovina,26,MF,Ermin Mahmić,FALSE,2005-03-14,21,2,0,Slovan Liberec,Football Association of the Czech Republic
+Group B,Canada,1,GK,Dayne St. Clair,FALSE,1997-05-09,29,20,0,Inter Miami CF,United States Soccer Federation
+Group B,Canada,2,DF,Alistair Johnston,FALSE,1998-10-08,27,58,1,Celtic,Scottish Football Association
+Group B,Canada,3,DF,Alfie Jones,FALSE,1997-10-07,28,2,0,Middlesbrough,The Football Association
+Group B,Canada,4,DF,Luc de Fougerolles,FALSE,2005-10-12,20,13,0,Dender,Royal Belgian Football Association
+Group B,Canada,5,DF,Joel Waterman,FALSE,1996-01-24,30,17,0,Chicago Fire FC,United States Soccer Federation
+Group B,Canada,6,MF,Mathieu Choinière,FALSE,1999-02-07,27,23,0,Los Angeles FC,United States Soccer Federation
+Group B,Canada,7,MF,Stephen Eustáquio,FALSE,1996-12-21,29,56,4,Los Angeles FC,United States Soccer Federation
+Group B,Canada,8,MF,Ismaël Koné,FALSE,2002-06-16,23,40,4,Sassuolo,Italian Football Federation
+Group B,Canada,9,FW,Cyle Larin,FALSE,1995-04-17,31,90,30,Southampton,The Football Association
+Group B,Canada,10,FW,Jonathan David,FALSE,2000-01-14,26,77,39,Juventus,Italian Football Federation
+Group B,Canada,11,MF,Liam Millar,FALSE,1999-09-27,26,41,1,Hull City,The Football Association
+Group B,Canada,12,FW,Tani Oluwaseyi,FALSE,2000-05-15,26,24,2,Villarreal,Royal Spanish Football Federation
+Group B,Canada,13,DF,Derek Cornelius,FALSE,1997-11-25,28,44,1,Rangers,Scottish Football Association
+Group B,Canada,14,MF,Jacob Shaffelburg,FALSE,1999-11-26,26,31,6,Los Angeles FC,United States Soccer Federation
+Group B,Canada,15,DF,Moïse Bombito,FALSE,2000-03-30,26,20,0,Nice,French Football Federation
+Group B,Canada,16,GK,Maxime Crépeau,FALSE,1994-05-11,32,32,0,Orlando City SC,United States Soccer Federation
+Group B,Canada,17,FW,Tajon Buchanan,FALSE,1999-02-08,27,60,8,Villarreal,Royal Spanish Football Federation
+Group B,Canada,18,GK,Owen Goodman,FALSE,2003-11-27,22,0,0,Barnsley,The Football Association
+Group B,Canada,19,DF,Alphonso Davies,TRUE,2000-11-02,25,58,15,Bayern Munich,German Football Association
+Group B,Canada,20,FW,Ali Ahmed,FALSE,2000-10-10,25,24,1,Norwich City,The Football Association
+Group B,Canada,21,MF,Jonathan Osorio,FALSE,1992-06-12,33,90,10,Toronto FC,Canadian Soccer Association
+Group B,Canada,22,DF,Richie Laryea,FALSE,1995-01-07,31,75,1,Toronto FC,Canadian Soccer Association
+Group B,Canada,23,DF,Niko Sigur,FALSE,2003-09-09,22,19,2,Hajduk Split,Croatian Football Federation
+Group B,Canada,24,FW,Promise David,FALSE,2001-07-03,24,10,3,Union Saint-Gilloise,Royal Belgian Football Association
+Group B,Canada,25,MF,Nathan Saliba,FALSE,2004-02-07,22,15,2,Anderlecht,Royal Belgian Football Association
+Group B,Canada,26,FW,Jayden Nelson,FALSE,2002-09-26,23,14,3,Austin FC,United States Soccer Federation
+Group B,Qatar,1,GK,Mahmud Abunada,FALSE,2000-02-05,26,5,0,Al-Rayyan,Qatar Football Association
+Group B,Qatar,2,DF,Pedro Miguel,FALSE,1990-08-06,35,105,3,Al-Sadd,Qatar Football Association
+Group B,Qatar,3,DF,Lucas Mendes,FALSE,1990-07-03,35,25,1,Al-Wakrah,Qatar Football Association
+Group B,Qatar,4,DF,Issa Laye,FALSE,1997-12-22,28,4,0,Al-Arabi,Qatar Football Association
+Group B,Qatar,5,DF,Jassem Gaber,FALSE,2002-02-20,24,32,1,Al-Rayyan,Qatar Football Association
+Group B,Qatar,6,MF,Abdulaziz Hatem,FALSE,1990-01-01,36,117,11,Al-Rayyan,Qatar Football Association
+Group B,Qatar,7,FW,Ahmed Alaaeldin,FALSE,1993-01-31,33,68,9,Al-Rayyan,Qatar Football Association
+Group B,Qatar,8,FW,Edmilson Junior,FALSE,1994-08-19,31,16,0,Al-Duhail,Qatar Football Association
+Group B,Qatar,9,FW,Mohammed Muntari,FALSE,1993-12-20,32,67,16,Al-Gharafa,Qatar Football Association
+Group B,Qatar,10,FW,Hassan Al-Haydos,TRUE,1990-12-11,35,186,41,Al-Sadd,Qatar Football Association
+Group B,Qatar,11,FW,Akram Afif,FALSE,1996-11-18,29,125,39,Al-Sadd,Qatar Football Association
+Group B,Qatar,12,MF,Karim Boudiaf,FALSE,1990-09-16,35,118,5,Al-Duhail,Qatar Football Association
+Group B,Qatar,13,DF,Ayoub Al-Oui,FALSE,2005-03-11,21,6,0,Al-Gharafa,Qatar Football Association
+Group B,Qatar,14,DF,Homam Ahmed,FALSE,1999-08-25,26,68,3,Cultural Leonesa,Royal Spanish Football Federation
+Group B,Qatar,15,FW,Yusuf Abdurisag,FALSE,1999-08-06,26,39,3,Al-Wakrah,Qatar Football Association
+Group B,Qatar,16,DF,Boualem Khoukhi,FALSE,1990-07-09,35,116,20,Al-Sadd,Qatar Football Association
+Group B,Qatar,17,MF,Ahmed Al-Ganehi,FALSE,2000-09-22,25,13,1,Al-Gharafa,Qatar Football Association
+Group B,Qatar,18,DF,Sultan Al-Brake,FALSE,1996-04-07,30,17,0,Al-Duhail,Qatar Football Association
+Group B,Qatar,19,FW,Almoez Ali,FALSE,1996-08-19,29,115,55,Al-Duhail,Qatar Football Association
+Group B,Qatar,20,MF,Ahmed Fathy,FALSE,1993-01-25,33,48,0,Al-Arabi,Qatar Football Association
+Group B,Qatar,21,GK,Salah Zakaria,FALSE,1999-04-24,27,8,0,Al-Duhail,Qatar Football Association
+Group B,Qatar,22,GK,Meshaal Barsham,FALSE,1998-02-14,28,52,0,Al-Sadd,Qatar Football Association
+Group B,Qatar,23,MF,Assim Madibo,FALSE,1996-10-22,29,51,0,Al-Wakrah,Qatar Football Association
+Group B,Qatar,24,FW,Tahsin Jamshid,FALSE,2006-06-16,19,3,0,Al-Duhail,Qatar Football Association
+Group B,Qatar,25,DF,Al-Hashmi Al-Hussain,FALSE,2003-08-15,22,8,0,Al-Arabi,Qatar Football Association
+Group B,Qatar,26,FW,Mohamed Manai,FALSE,2002-10-25,23,10,0,Al-Shamal,Qatar Football Association
+Group B,Switzerland,1,GK,Gregor Kobel,FALSE,1997-12-06,28,21,0,Borussia Dortmund,German Football Association
+Group B,Switzerland,2,DF,Miro Muheim,FALSE,1998-03-24,28,10,0,Hamburger SV,German Football Association
+Group B,Switzerland,3,DF,Silvan Widmer,FALSE,1993-03-05,33,60,5,Mainz 05,German Football Association
+Group B,Switzerland,4,DF,Nico Elvedi,FALSE,1996-09-30,29,67,3,Borussia Mönchengladbach,German Football Association
+Group B,Switzerland,5,DF,Manuel Akanji,FALSE,1995-07-19,30,81,4,Inter Milan,Italian Football Federation
+Group B,Switzerland,6,MF,Denis Zakaria,FALSE,1996-11-20,29,65,3,Monaco,French Football Federation
+Group B,Switzerland,7,FW,Breel Embolo,FALSE,1997-02-14,29,86,24,Rennes,French Football Federation
+Group B,Switzerland,8,MF,Remo Freuler,FALSE,1992-04-15,34,88,11,Bologna,Italian Football Federation
+Group B,Switzerland,9,MF,Johan Manzambi,FALSE,2005-10-14,20,12,3,SC Freiburg,German Football Association
+Group B,Switzerland,10,MF,Granit Xhaka,TRUE,1992-09-27,33,146,17,Sunderland,The Football Association
+Group B,Switzerland,11,FW,Dan Ndoye,FALSE,2000-10-25,25,31,8,Nottingham Forest,The Football Association
+Group B,Switzerland,12,GK,Yvon Mvogo,FALSE,1994-06-06,32,13,0,Lorient,French Football Federation
+Group B,Switzerland,13,DF,Ricardo Rodriguez,FALSE,1992-08-25,33,138,9,Real Betis,Royal Spanish Football Federation
+Group B,Switzerland,14,MF,Ardon Jashari,FALSE,2002-07-30,23,8,0,Milan,Italian Football Federation
+Group B,Switzerland,15,MF,Djibril Sow,FALSE,1997-02-06,29,52,0,Sevilla,Royal Spanish Football Federation
+Group B,Switzerland,16,FW,Christian Fassnacht,FALSE,1993-11-11,32,23,5,Young Boys,Swiss Football Association
+Group B,Switzerland,17,FW,Rubén Vargas,FALSE,1998-08-05,27,61,11,Sevilla,Royal Spanish Football Federation
+Group B,Switzerland,18,DF,Eray Cömert,FALSE,1998-02-04,28,22,0,Valencia,Royal Spanish Football Federation
+Group B,Switzerland,19,FW,Noah Okafor,FALSE,2000-05-24,26,25,2,Leeds United,The Football Association
+Group B,Switzerland,20,MF,Michel Aebischer,FALSE,1997-01-06,29,40,2,Pisa,Italian Football Federation
+Group B,Switzerland,21,GK,Marvin Keller,FALSE,2002-07-03,23,1,0,Young Boys,Swiss Football Association
+Group B,Switzerland,22,MF,Fabian Rieder,FALSE,2002-02-16,24,28,1,FC Augsburg,German Football Association
+Group B,Switzerland,23,FW,Zeki Amdouni,FALSE,2000-12-04,25,29,11,Burnley,The Football Association
+Group B,Switzerland,24,DF,Aurèle Amenda,FALSE,2003-07-31,22,7,0,Eintracht Frankfurt,German Football Association
+Group B,Switzerland,25,DF,Luca Jaquez,FALSE,2003-06-02,23,3,0,VfB Stuttgart,German Football Association
+Group B,Switzerland,26,FW,Cedric Itten,FALSE,1996-12-27,29,15,5,Fortuna Düsseldorf,German Football Association
+Group C,Brazil,1,GK,Alisson,FALSE,1992-10-02,33,78,0,Liverpool,The Football Association
+Group C,Brazil,2,MF,Éderson Silva,FALSE,1999-07-07,26,3,0,Atalanta,Italian Football Federation
+Group C,Brazil,3,DF,Gabriel Magalhães,FALSE,1997-12-19,28,17,1,Arsenal,The Football Association
+Group C,Brazil,4,DF,Marquinhos,TRUE,1994-05-14,32,105,7,Paris Saint-Germain,French Football Federation
+Group C,Brazil,5,MF,Casemiro,FALSE,1992-02-23,34,86,9,Manchester United,The Football Association
+Group C,Brazil,6,DF,Alex Sandro,FALSE,1991-01-26,35,45,2,Flamengo,Brazilian Football Confederation
+Group C,Brazil,7,FW,Vinícius Júnior,FALSE,2000-07-12,25,49,9,Real Madrid,Royal Spanish Football Federation
+Group C,Brazil,8,MF,Bruno Guimarães,FALSE,1997-11-16,28,43,3,Newcastle United,The Football Association
+Group C,Brazil,9,FW,Matheus Cunha,FALSE,1999-05-27,27,23,1,Manchester United,The Football Association
+Group C,Brazil,10,FW,Neymar,FALSE,1992-02-05,34,128,79,Santos,Brazilian Football Confederation
+Group C,Brazil,11,FW,Raphinha,FALSE,1996-12-14,29,39,11,Barcelona,Royal Spanish Football Federation
+Group C,Brazil,12,GK,Weverton,FALSE,1987-12-13,38,11,0,Grêmio,Brazilian Football Confederation
+Group C,Brazil,13,DF,Danilo Luiz,FALSE,1991-07-15,34,70,1,Flamengo,Brazilian Football Confederation
+Group C,Brazil,14,DF,Bremer,FALSE,1997-03-18,29,8,1,Juventus,Italian Football Federation
+Group C,Brazil,15,DF,Léo Pereira,FALSE,1996-01-31,30,4,0,Flamengo,Brazilian Football Confederation
+Group C,Brazil,16,DF,Douglas Santos,FALSE,1994-03-22,32,7,0,Zenit Saint Petersburg,Russian Football Union
+Group C,Brazil,17,MF,Fabinho,FALSE,1993-10-23,32,33,0,Al-Ittihad,Saudi Arabian Football Federation
+Group C,Brazil,18,MF,Danilo Santos,FALSE,2001-04-29,25,4,2,Botafogo,Brazilian Football Confederation
+Group C,Brazil,19,FW,Endrick,FALSE,2006-07-21,19,17,4,Lyon,French Football Federation
+Group C,Brazil,20,MF,Lucas Paquetá,FALSE,1997-08-27,28,63,13,Flamengo,Brazilian Football Confederation
+Group C,Brazil,21,FW,Luiz Henrique,FALSE,2001-01-02,25,15,2,Zenit Saint Petersburg,Russian Football Union
+Group C,Brazil,22,FW,Gabriel Martinelli,FALSE,2001-06-18,24,23,4,Arsenal,The Football Association
+Group C,Brazil,23,GK,Ederson Moraes,FALSE,1993-08-17,32,32,0,Fenerbahçe,Turkish Football Federation
+Group C,Brazil,24,DF,Roger Ibañez,FALSE,1998-11-23,27,7,0,Al-Ahli,Saudi Arabian Football Federation
+Group C,Brazil,25,FW,Igor Thiago,FALSE,2001-06-26,24,4,2,Brentford,The Football Association
+Group C,Brazil,26,FW,Rayan,FALSE,2006-08-03,19,2,1,Bournemouth,The Football Association
+Group C,Haiti,1,GK,Johny Placide,TRUE,1988-01-29,38,82,0,Bastia,French Football Federation
+Group C,Haiti,2,DF,Carlens Arcus,FALSE,1996-06-28,29,56,1,Angers,French Football Federation
+Group C,Haiti,3,DF,Keeto Thermoncy,FALSE,2006-03-29,20,1,0,Young Boys,Swiss Football Association
+Group C,Haiti,4,DF,Ricardo Adé,FALSE,1990-05-21,36,59,2,LDU Quito,Ecuadorian Football Federation
+Group C,Haiti,5,DF,Hannes Delcroix,FALSE,1999-02-28,27,7,0,Lugano,Swiss Football Association
+Group C,Haiti,6,MF,Carl Sainté,FALSE,2002-08-09,23,26,0,El Paso Locomotive FC,United States Soccer Federation
+Group C,Haiti,7,FW,Derrick Etienne Jr.,FALSE,1996-11-25,29,51,8,Toronto FC,Canadian Soccer Association
+Group C,Haiti,8,DF,Martin Expérience,FALSE,1999-03-09,27,21,0,Nancy,French Football Federation
+Group C,Haiti,9,FW,Duckens Nazon,FALSE,1994-04-07,32,82,44,Esteghlal,Football Federation Islamic Republic of Iran
+Group C,Haiti,10,MF,Jean-Ricner Bellegarde,FALSE,1998-06-27,27,10,0,Wolverhampton Wanderers,The Football Association
+Group C,Haiti,11,FW,Louicius Deedson,FALSE,2001-02-11,25,32,10,FC Dallas,United States Soccer Federation
+Group C,Haiti,12,GK,Alexandre Pierre,FALSE,2001-02-25,25,16,0,Sochaux,French Football Federation
+Group C,Haiti,13,DF,Duke Lacroix,FALSE,1993-10-14,32,16,3,Colorado Springs Switchbacks FC,United States Soccer Federation
+Group C,Haiti,14,DF,Garven Metusala,FALSE,1999-12-31,26,16,0,Colorado Springs Switchbacks FC,United States Soccer Federation
+Group C,Haiti,15,FW,Ruben Providence,FALSE,2001-07-07,24,15,3,Almere City,Royal Dutch Football Association
+Group C,Haiti,16,FW,Lenny Joseph,FALSE,2000-10-12,25,2,1,Ferencváros,Hungarian Football Federation
+Group C,Haiti,17,MF,Danley Jean Jacques,FALSE,2000-05-20,26,31,6,Philadelphia Union,United States Soccer Federation
+Group C,Haiti,18,FW,Wilson Isidor,FALSE,2000-08-27,25,4,2,Sunderland,The Football Association
+Group C,Haiti,19,FW,Yassin Fortuné,FALSE,1999-01-30,27,4,0,Vizela,Portuguese Football Federation
+Group C,Haiti,20,FW,Frantzdy Pierrot,FALSE,1995-03-29,31,51,34,Çaykur Rizespor,Turkish Football Federation
+Group C,Haiti,21,FW,Josué Casimir,FALSE,2001-09-24,24,7,0,Auxerre,French Football Federation
+Group C,Haiti,22,DF,Jean-Kévin Duverne,FALSE,1997-07-12,28,17,1,Gent,Royal Belgian Football Association
+Group C,Haiti,23,GK,Josué Duverger,FALSE,2000-04-27,26,7,0,Cosmos Koblenz,German Football Association
+Group C,Haiti,24,DF,Wilguens Paugain,FALSE,2001-08-24,24,8,0,Zulte Waregem,Royal Belgian Football Association
+Group C,Haiti,25,MF,Dominique Simon,FALSE,2000-07-29,25,2,0,Tatran Prešov,Slovak Football Association
+Group C,Haiti,26,MF,Woodensky Pierre,FALSE,2004-12-30,21,1,0,Violette,Haitian Football Federation
+Group C,Morocco,1,GK,Yassine Bounou,FALSE,1991-04-05,35,90,0,Al-Hilal,Saudi Arabian Football Federation
+Group C,Morocco,2,DF,Achraf Hakimi,TRUE,1998-11-04,27,96,11,Paris Saint-Germain,French Football Federation
+Group C,Morocco,3,DF,Noussair Mazraoui,FALSE,1997-11-14,28,45,2,Manchester United,The Football Association
+Group C,Morocco,4,MF,Sofyan Amrabat,FALSE,1996-08-21,29,75,0,Real Betis,Royal Spanish Football Federation
+Group C,Morocco,5,DF,Marwane Saâdane,FALSE,1992-01-17,34,8,0,Al-Fateh,Saudi Arabian Football Federation
+Group C,Morocco,6,MF,Ayyoub Bouaddi,FALSE,2007-10-02,18,3,0,Lille,French Football Federation
+Group C,Morocco,7,MF,Chemsdine Talbi,FALSE,2005-05-09,21,5,0,Sunderland,The Football Association
+Group C,Morocco,8,MF,Azzedine Ounahi,FALSE,2000-04-19,26,49,9,Girona,Royal Spanish Football Federation
+Group C,Morocco,9,FW,Soufiane Rahimi,FALSE,1996-06-02,30,37,12,Al Ain,United Arab Emirates Football Association
+Group C,Morocco,10,FW,Brahim Díaz,FALSE,1999-08-03,26,26,14,Real Madrid,Royal Spanish Football Federation
+Group C,Morocco,11,MF,Ismael Saibari,FALSE,2001-01-28,25,30,9,PSV Eindhoven,Royal Dutch Football Association
+Group C,Morocco,12,GK,Munir Mohamedi,FALSE,1989-05-10,37,52,0,RS Berkane,Royal Moroccan Football Federation
+Group C,Morocco,13,DF,Zakaria El Ouahdi,FALSE,2001-12-31,24,3,0,Genk,Royal Belgian Football Association
+Group C,Morocco,14,DF,Issa Diop,FALSE,1997-01-09,29,4,0,Fulham,The Football Association
+Group C,Morocco,15,MF,Samir El Mourabet,FALSE,2005-10-06,20,4,0,Strasbourg,French Football Federation
+Group C,Morocco,16,MF,Gessime Yassine,FALSE,2005-11-22,20,4,0,Strasbourg,French Football Federation
+Group C,Morocco,17,FW,Amine Sbaï,FALSE,2000-11-05,25,2,0,Angers,French Football Federation
+Group C,Morocco,18,DF,Chadi Riad,FALSE,2003-06-17,22,6,1,Crystal Palace,The Football Association
+Group C,Morocco,19,DF,Youssef Belammari,FALSE,1998-09-20,27,18,0,Al Ahly,Egyptian Football Association
+Group C,Morocco,20,FW,Ayoub El Kaabi,FALSE,1993-06-25,32,71,35,Olympiacos,Hellenic Football Federation
+Group C,Morocco,21,FW,Ayoube Amaimouni,FALSE,2004-11-30,21,2,0,Eintracht Frankfurt,German Football Association
+Group C,Morocco,22,GK,Ahmed Reda Tagnaouti,FALSE,1996-04-05,30,3,0,AS FAR,Royal Moroccan Football Federation
+Group C,Morocco,23,MF,Bilal El Khannouss,FALSE,2004-05-10,22,37,3,VfB Stuttgart,German Football Association
+Group C,Morocco,24,MF,Neil El Aynaoui,FALSE,2001-07-02,24,16,2,Roma,Italian Football Federation
+Group C,Morocco,25,DF,Redouane Halhal,FALSE,2003-03-05,23,3,0,Mechelen,Royal Belgian Football Association
+Group C,Morocco,26,DF,Anass Salah-Eddine,FALSE,2002-01-18,24,9,0,PSV Eindhoven,Royal Dutch Football Association
+Group C,Scotland,1,GK,Angus Gunn,FALSE,1996-01-22,30,22,0,Nottingham Forest,The Football Association
+Group C,Scotland,2,DF,Aaron Hickey,FALSE,2002-06-10,24,21,0,Brentford,The Football Association
+Group C,Scotland,3,DF,Andy Robertson,TRUE,1994-03-11,32,94,4,Liverpool,The Football Association
+Group C,Scotland,4,MF,Scott McTominay,FALSE,1996-12-08,29,70,15,Napoli,Italian Football Federation
+Group C,Scotland,5,DF,Grant Hanley,FALSE,1991-11-20,34,68,2,Hibernian,Scottish Football Association
+Group C,Scotland,6,DF,Kieran Tierney,FALSE,1997-06-05,29,56,2,Celtic,Scottish Football Association
+Group C,Scotland,7,MF,John McGinn,FALSE,1994-10-18,31,86,20,Aston Villa,The Football Association
+Group C,Scotland,8,MF,Tyler Fletcher,FALSE,2007-03-19,19,2,0,Manchester United,The Football Association
+Group C,Scotland,9,FW,Lyndon Dykes,FALSE,1995-10-07,30,51,10,Charlton Athletic,The Football Association
+Group C,Scotland,10,FW,Ché Adams,FALSE,1996-07-13,29,47,13,Torino,Italian Football Federation
+Group C,Scotland,11,MF,Ryan Christie,FALSE,1995-02-22,31,68,10,Bournemouth,The Football Association
+Group C,Scotland,12,GK,Liam Kelly,FALSE,1996-01-23,30,3,0,Rangers,Scottish Football Association
+Group C,Scotland,13,DF,Jack Hendry,FALSE,1995-05-07,31,38,3,Al-Ettifaq,Saudi Arabian Football Federation
+Group C,Scotland,14,FW,Ross Stewart,FALSE,1996-07-11,29,3,0,Southampton,The Football Association
+Group C,Scotland,15,DF,John Souttar,FALSE,1996-09-25,29,24,2,Rangers,Scottish Football Association
+Group C,Scotland,16,DF,Dominic Hyam,FALSE,1995-12-20,30,4,0,Wrexham,Football Association of Wales
+Group C,Scotland,17,FW,Ben Gannon-Doak,FALSE,2005-11-11,20,14,1,Bournemouth,The Football Association
+Group C,Scotland,18,FW,George Hirst,FALSE,1999-02-15,27,10,1,Ipswich Town,The Football Association
+Group C,Scotland,19,MF,Lewis Ferguson,FALSE,1999-08-24,26,24,1,Bologna,Italian Football Federation
+Group C,Scotland,20,FW,Lawrence Shankland,FALSE,1995-08-10,30,20,7,Heart of Midlothian,Scottish Football Association
+Group C,Scotland,21,GK,Craig Gordon,FALSE,1982-12-31,43,84,0,Heart of Midlothian,Scottish Football Association
+Group C,Scotland,22,DF,Nathan Patterson,FALSE,2001-10-16,24,26,1,Everton,The Football Association
+Group C,Scotland,23,MF,Kenny McLean,FALSE,1992-01-08,34,58,3,Norwich City,The Football Association
+Group C,Scotland,24,DF,Anthony Ralston,FALSE,1998-11-16,27,27,1,Celtic,Scottish Football Association
+Group C,Scotland,25,FW,Findlay Curtis,FALSE,2006-06-09,20,3,1,Kilmarnock,Scottish Football Association
+Group C,Scotland,26,DF,Scott McKenna,FALSE,1996-11-12,29,50,1,Dinamo Zagreb,Croatian Football Federation
+Group D,Australia,1,GK,Mathew Ryan,TRUE,1992-04-08,34,104,0,Levante,Royal Spanish Football Federation
+Group D,Australia,2,DF,Miloš Degenek,FALSE,1994-04-28,32,57,1,APOEL,Cyprus Football Association
+Group D,Australia,3,DF,Alessandro Circati,FALSE,2003-10-10,22,13,1,Parma,Italian Football Federation
+Group D,Australia,4,DF,Jacob Italiano,FALSE,2001-07-30,24,5,0,Grazer AK,Austrian Football Association
+Group D,Australia,5,DF,Jordan Bos,FALSE,2002-10-29,23,27,4,Feyenoord,Royal Dutch Football Association
+Group D,Australia,6,DF,Jason Geria,FALSE,1993-05-10,33,14,0,Albirex Niigata,Japan Football Association
+Group D,Australia,7,FW,Mathew Leckie,FALSE,1991-02-04,35,80,14,Melbourne City,Football Australia
+Group D,Australia,8,MF,Connor Metcalfe,FALSE,1999-11-05,26,36,1,FC St. Pauli,German Football Association
+Group D,Australia,9,FW,Mohamed Touré,FALSE,2004-03-26,22,10,2,Norwich City,The Football Association
+Group D,Australia,10,FW,Ajdin Hrustic,FALSE,1996-07-05,29,37,4,Heracles Almelo,Royal Dutch Football Association
+Group D,Australia,11,FW,Awer Mabil,FALSE,1995-09-15,30,38,10,Castellón,Royal Spanish Football Federation
+Group D,Australia,12,GK,Paul Izzo,FALSE,1995-01-06,31,4,0,Randers,Danish Football Association
+Group D,Australia,13,MF,Aiden O'Neill,FALSE,1998-07-04,27,31,0,New York City FC,United States Soccer Federation
+Group D,Australia,14,MF,Cammy Devlin,FALSE,1998-06-07,28,5,0,Heart of Midlothian,Scottish Football Association
+Group D,Australia,15,DF,Kai Trewin,FALSE,2001-05-18,25,6,0,New York City FC,United States Soccer Federation
+Group D,Australia,16,DF,Aziz Behich,FALSE,1990-12-16,35,84,3,Melbourne City,Football Australia
+Group D,Australia,17,FW,Nestory Irankunda,FALSE,2006-02-09,20,15,5,Watford,The Football Association
+Group D,Australia,18,GK,Patrick Beach,FALSE,2003-08-06,22,2,0,Melbourne City,Football Australia
+Group D,Australia,19,DF,Harry Souttar,FALSE,1998-10-22,27,38,11,Leicester City,The Football Association
+Group D,Australia,20,FW,Cristian Volpato,FALSE,2003-11-15,22,1,0,Sassuolo,Italian Football Federation
+Group D,Australia,21,DF,Cameron Burgess,FALSE,1995-10-21,30,27,0,Swansea City,Football Association of Wales
+Group D,Australia,22,MF,Jackson Irvine,FALSE,1993-03-07,33,82,14,FC St. Pauli,German Football Association
+Group D,Australia,23,FW,Nishan Velupillay,FALSE,2001-05-07,25,7,3,Melbourne Victory,Football Australia
+Group D,Australia,24,MF,Paul Okon-Engstler,FALSE,2005-01-24,21,6,0,Sydney FC,Football Australia
+Group D,Australia,25,DF,Lucas Herrington,FALSE,2007-09-05,18,4,0,Colorado Rapids,United States Soccer Federation
+Group D,Australia,26,FW,Tete Yengi,FALSE,2000-11-28,25,1,1,Machida Zelvia,Japan Football Association
+Group D,Paraguay,1,GK,Gatito Fernández,FALSE,1988-03-29,38,31,0,Cerro Porteño,Paraguayan Football Association
+Group D,Paraguay,2,DF,Gustavo Velázquez,FALSE,1991-04-17,35,13,1,Cerro Porteño,Paraguayan Football Association
+Group D,Paraguay,3,DF,Omar Alderete,FALSE,1996-12-26,29,36,3,Sunderland,The Football Association
+Group D,Paraguay,4,DF,Juan José Cáceres,FALSE,2000-06-01,26,17,0,Dynamo Moscow,Russian Football Union
+Group D,Paraguay,5,DF,Fabián Balbuena,FALSE,1991-08-23,34,48,2,Grêmio,Brazilian Football Confederation
+Group D,Paraguay,6,DF,Júnior Alonso,FALSE,1993-02-09,33,71,3,Atlético Mineiro,Brazilian Football Confederation
+Group D,Paraguay,7,MF,Ramón Sosa,FALSE,1999-08-31,26,29,1,Palmeiras,Brazilian Football Confederation
+Group D,Paraguay,8,MF,Diego Gómez,FALSE,2003-03-27,23,24,3,Brighton & Hove Albion,The Football Association
+Group D,Paraguay,9,FW,Antonio Sanabria,FALSE,1996-03-04,30,48,7,Cremonese,Italian Football Federation
+Group D,Paraguay,10,MF,Miguel Almirón,FALSE,1994-02-10,32,76,10,Atlanta United FC,United States Soccer Federation
+Group D,Paraguay,11,MF,Maurício,FALSE,2001-06-22,24,3,0,Palmeiras,Brazilian Football Confederation
+Group D,Paraguay,12,GK,Orlando Gill,FALSE,2000-06-11,26,6,0,San Lorenzo,Argentine Football Association
+Group D,Paraguay,13,DF,José Canale,FALSE,1996-07-20,29,2,0,Lanús,Argentine Football Association
+Group D,Paraguay,14,MF,Andrés Cubas,FALSE,1996-05-11,30,33,0,Vancouver Whitecaps FC,Canadian Soccer Association
+Group D,Paraguay,15,DF,Gustavo Gómez,TRUE,1993-05-06,33,89,4,Palmeiras,Brazilian Football Confederation
+Group D,Paraguay,16,MF,Damián Bobadilla,FALSE,2001-07-11,24,19,1,São Paulo,Brazilian Football Confederation
+Group D,Paraguay,17,FW,Kaku,FALSE,1995-01-11,31,33,6,Al Ain,United Arab Emirates Football Association
+Group D,Paraguay,18,FW,Álex Arce,FALSE,1995-06-16,30,15,1,Independiente Rivadavia,Argentine Football Association
+Group D,Paraguay,19,FW,Julio Enciso,FALSE,2004-01-23,22,32,4,Strasbourg,French Football Federation
+Group D,Paraguay,20,MF,Braian Ojeda,FALSE,2000-06-27,25,17,0,Orlando City SC,United States Soccer Federation
+Group D,Paraguay,21,FW,Gabriel Ávalos,FALSE,1991-07-09,34,23,2,Independiente,Argentine Football Association
+Group D,Paraguay,22,GK,Gastón Olveira,FALSE,1993-04-21,33,1,0,Olimpia,Paraguayan Football Association
+Group D,Paraguay,23,MF,Matías Galarza,FALSE,2002-02-11,24,15,3,Atlanta United FC,United States Soccer Federation
+Group D,Paraguay,24,MF,Gustavo Caballero,FALSE,2001-09-21,24,2,1,Portsmouth,The Football Association
+Group D,Paraguay,25,FW,Isidro Pitta,FALSE,1999-08-14,26,5,0,Red Bull Bragantino,Brazilian Football Confederation
+Group D,Paraguay,26,DF,Alexandro Maidana,FALSE,2005-07-26,20,2,1,Talleres,Argentine Football Association
+Group D,Turkey,1,GK,Mert Günok,FALSE,1989-03-01,37,37,0,Fenerbahçe,Turkish Football Federation
+Group D,Turkey,2,DF,Zeki Çelik,FALSE,1997-02-17,29,61,3,Roma,Italian Football Federation
+Group D,Turkey,3,DF,Merih Demiral,FALSE,1998-03-05,28,62,6,Al-Ahli,Saudi Arabian Football Federation
+Group D,Turkey,4,DF,Çağlar Söyüncü,FALSE,1996-05-23,30,60,2,Fenerbahçe,Turkish Football Federation
+Group D,Turkey,5,MF,Salih Özcan,FALSE,1998-01-11,28,30,1,Borussia Dortmund,German Football Association
+Group D,Turkey,6,MF,Orkun Kökçü,FALSE,2000-12-29,25,50,4,Beşiktaş,Turkish Football Federation
+Group D,Turkey,7,FW,Kerem Aktürkoğlu,FALSE,1998-10-21,27,52,15,Fenerbahçe,Turkish Football Federation
+Group D,Turkey,8,FW,Arda Güler,FALSE,2005-02-25,21,29,6,Real Madrid,Royal Spanish Football Federation
+Group D,Turkey,9,FW,Deniz Gül,FALSE,2004-07-02,21,8,2,Porto,Portuguese Football Federation
+Group D,Turkey,10,MF,Hakan Çalhanoğlu,TRUE,1994-02-08,32,105,22,Inter Milan,Italian Football Federation
+Group D,Turkey,11,FW,Kenan Yıldız,FALSE,2005-05-04,21,28,5,Juventus,Italian Football Federation
+Group D,Turkey,12,GK,Altay Bayındır,FALSE,1998-04-14,28,12,0,Manchester United,The Football Association
+Group D,Turkey,13,DF,Eren Elmalı,FALSE,2000-07-07,25,23,0,Galatasaray,Turkish Football Federation
+Group D,Turkey,14,DF,Abdülkerim Bardakcı,FALSE,1994-09-07,31,27,2,Galatasaray,Turkish Football Federation
+Group D,Turkey,15,DF,Ozan Kabak,FALSE,2000-03-25,26,30,2,TSG Hoffenheim,German Football Association
+Group D,Turkey,16,MF,İsmail Yüksek,FALSE,1999-01-26,27,32,1,Fenerbahçe,Turkish Football Federation
+Group D,Turkey,17,FW,İrfan Can Kahveci,FALSE,1995-07-15,30,47,6,Kasımpaşa,Turkish Football Federation
+Group D,Turkey,18,DF,Mert Müldür,FALSE,1999-04-03,27,45,3,Fenerbahçe,Turkish Football Federation
+Group D,Turkey,19,FW,Yunus Akgün,FALSE,2000-07-07,25,19,4,Galatasaray,Turkish Football Federation
+Group D,Turkey,20,DF,Ferdi Kadıoğlu,FALSE,1999-10-07,26,30,2,Brighton & Hove Albion,The Football Association
+Group D,Turkey,21,FW,Barış Alper Yılmaz,FALSE,2000-05-23,26,35,4,Galatasaray,Turkish Football Federation
+Group D,Turkey,22,MF,Kaan Ayhan,FALSE,1994-11-10,31,73,5,Galatasaray,Turkish Football Federation
+Group D,Turkey,23,GK,Uğurcan Çakır,FALSE,1996-04-05,30,39,0,Galatasaray,Turkish Football Federation
+Group D,Turkey,24,FW,Oğuz Aydın,FALSE,2000-10-27,25,11,0,Fenerbahçe,Turkish Football Federation
+Group D,Turkey,25,DF,Samet Akaydin,FALSE,1994-03-13,32,19,1,Çaykur Rizespor,Turkish Football Federation
+Group D,Turkey,26,FW,Can Uzun,FALSE,2005-11-11,20,6,1,Eintracht Frankfurt,German Football Association
+Group D,United States,1,GK,Matt Turner,FALSE,1994-06-24,31,54,0,New England Revolution,United States Soccer Federation
+Group D,United States,2,DF,Sergiño Dest,FALSE,2000-11-03,25,39,3,PSV Eindhoven,Royal Dutch Football Association
+Group D,United States,3,DF,Chris Richards,FALSE,2000-03-28,26,36,3,Crystal Palace,The Football Association
+Group D,United States,4,MF,Tyler Adams,FALSE,1999-02-14,27,54,2,Bournemouth,The Football Association
+Group D,United States,5,DF,Antonee Robinson,FALSE,1997-08-08,28,54,5,Fulham,The Football Association
+Group D,United States,6,DF,Auston Trusty,FALSE,1998-08-12,27,8,0,Celtic,Scottish Football Association
+Group D,United States,7,MF,Giovanni Reyna,FALSE,2002-11-13,23,38,9,Borussia Mönchengladbach,German Football Association
+Group D,United States,8,MF,Weston McKennie,FALSE,1998-08-28,27,66,12,Juventus,Italian Football Federation
+Group D,United States,9,FW,Ricardo Pepi,FALSE,2003-01-09,23,37,13,PSV Eindhoven,Royal Dutch Football Association
+Group D,United States,10,FW,Christian Pulisic,FALSE,1998-09-18,27,86,33,Milan,Italian Football Federation
+Group D,United States,11,FW,Brenden Aaronson,FALSE,2000-10-22,25,58,9,Leeds United,The Football Association
+Group D,United States,12,DF,Miles Robinson,FALSE,1997-03-14,29,40,3,FC Cincinnati,United States Soccer Federation
+Group D,United States,13,DF,Tim Ream,TRUE,1987-10-05,38,82,1,Charlotte FC,United States Soccer Federation
+Group D,United States,14,MF,Sebastian Berhalter,FALSE,2001-05-10,25,13,1,Vancouver Whitecaps FC,Canadian Soccer Association
+Group D,United States,15,MF,Cristian Roldan,FALSE,1995-06-03,31,47,0,Seattle Sounders FC,United States Soccer Federation
+Group D,United States,16,DF,Alex Freeman,FALSE,2004-08-09,21,17,2,Villarreal,Royal Spanish Football Federation
+Group D,United States,17,MF,Malik Tillman,FALSE,2002-05-28,24,30,3,Bayer Leverkusen,German Football Association
+Group D,United States,18,DF,Max Arfsten,FALSE,2001-04-19,25,20,1,Columbus Crew,United States Soccer Federation
+Group D,United States,19,FW,Haji Wright,FALSE,1998-03-27,28,20,7,Coventry City,The Football Association
+Group D,United States,20,FW,Folarin Balogun,FALSE,2001-07-03,24,27,9,Monaco,French Football Federation
+Group D,United States,21,FW,Timothy Weah,FALSE,2000-02-22,26,51,7,Marseille,French Football Federation
+Group D,United States,22,DF,Mark McKenzie,FALSE,1999-02-25,27,29,0,Toulouse,French Football Federation
+Group D,United States,23,DF,Joe Scally,FALSE,2002-12-31,23,26,0,Borussia Mönchengladbach,German Football Association
+Group D,United States,24,GK,Matt Freese,FALSE,1998-09-02,27,15,0,New York City FC,United States Soccer Federation
+Group D,United States,25,GK,Chris Brady,FALSE,2004-03-03,22,1,0,Chicago Fire FC,United States Soccer Federation
+Group D,United States,26,FW,Alejandro Zendejas,FALSE,1998-02-07,28,14,2,América,Mexican Football Federation
+Group E,Curaçao,1,GK,Eloy Room,FALSE,1989-02-06,37,71,0,Miami FC,United States Soccer Federation
+Group E,Curaçao,2,DF,Shurandy Sambo,FALSE,2001-08-19,24,8,0,Sparta Rotterdam,Royal Dutch Football Association
+Group E,Curaçao,3,DF,Juriën Gaari,FALSE,1993-12-23,32,60,1,Abha,Saudi Arabian Football Federation
+Group E,Curaçao,4,DF,Roshon van Eijma,FALSE,1998-06-09,28,28,1,RKC Waalwijk,Royal Dutch Football Association
+Group E,Curaçao,5,DF,Sherel Floranus,FALSE,1998-08-23,27,28,0,PEC Zwolle,Royal Dutch Football Association
+Group E,Curaçao,6,MF,Godfried Roemeratoe,FALSE,1999-08-19,26,28,1,RKC Waalwijk,Royal Dutch Football Association
+Group E,Curaçao,7,MF,Juninho Bacuna,FALSE,1997-08-07,28,49,15,Volendam,Royal Dutch Football Association
+Group E,Curaçao,8,MF,Livano Comenencia,FALSE,2004-02-03,22,20,2,Zürich,Swiss Football Association
+Group E,Curaçao,9,FW,Jürgen Locadia,FALSE,1993-11-07,32,13,1,Miami FC,United States Soccer Federation
+Group E,Curaçao,10,MF,Leandro Bacuna,TRUE,1991-08-21,34,72,16,Iğdır,Turkish Football Federation
+Group E,Curaçao,11,FW,Jeremy Antonisse,FALSE,2002-03-29,24,27,4,Kifisia,Hellenic Football Federation
+Group E,Curaçao,12,FW,Sontje Hansen,FALSE,2002-05-18,24,6,1,Middlesbrough,The Football Association
+Group E,Curaçao,13,FW,Tyrese Noslin,FALSE,2002-09-11,23,7,1,Telstar,Royal Dutch Football Association
+Group E,Curaçao,14,FW,Kenji Gorré,FALSE,1994-09-29,31,38,6,Maccabi Haifa,Israel Football Association
+Group E,Curaçao,15,MF,Ar'jany Martha,FALSE,2003-09-04,22,9,2,Rotherham United,The Football Association
+Group E,Curaçao,16,FW,Jearl Margaritha,FALSE,2000-04-10,26,22,5,Beveren,Royal Belgian Football Association
+Group E,Curaçao,17,FW,Brandley Kuwas,FALSE,1992-09-19,33,35,2,Volendam,Royal Dutch Football Association
+Group E,Curaçao,18,DF,Armando Obispo,FALSE,1999-03-05,27,6,0,PSV Eindhoven,Royal Dutch Football Association
+Group E,Curaçao,19,FW,Gervane Kastaneer,FALSE,1996-06-09,30,29,9,Terengganu,Football Association of Malaysia
+Group E,Curaçao,20,DF,Joshua Brenet,FALSE,1994-03-20,32,18,2,Kayserispor,Turkish Football Federation
+Group E,Curaçao,21,MF,Tahith Chong,FALSE,1999-12-04,26,6,3,Sheffield United,The Football Association
+Group E,Curaçao,22,MF,Kevin Felida,FALSE,1999-11-11,26,19,1,Den Bosch,Royal Dutch Football Association
+Group E,Curaçao,23,DF,Riechedly Bazoer,FALSE,1996-10-12,29,5,0,Konyaspor,Turkish Football Federation
+Group E,Curaçao,24,DF,Deveron Fonville,FALSE,2003-05-16,23,2,0,NEC,Royal Dutch Football Association
+Group E,Curaçao,25,GK,Tyrick Bodak,FALSE,2002-05-15,24,4,0,Telstar,Royal Dutch Football Association
+Group E,Curaçao,26,GK,Trevor Doornbusch,FALSE,1999-07-06,26,8,0,VVV-Venlo,Royal Dutch Football Association
+Group E,Ecuador,1,GK,Hernán Galíndez,FALSE,1987-03-30,39,35,0,Huracán,Argentine Football Association
+Group E,Ecuador,2,DF,Félix Torres,FALSE,1997-01-11,29,49,5,Internacional,Brazilian Football Confederation
+Group E,Ecuador,3,DF,Piero Hincapié,FALSE,2002-01-09,24,52,3,Arsenal,The Football Association
+Group E,Ecuador,4,DF,Joel Ordóñez,FALSE,2004-04-21,22,17,0,Club Brugge,Royal Belgian Football Association
+Group E,Ecuador,5,MF,Jordy Alcívar,FALSE,1999-08-05,26,11,1,Independiente del Valle,Ecuadorian Football Federation
+Group E,Ecuador,6,DF,Willian Pacho,FALSE,2001-10-16,24,34,2,Paris Saint-Germain,French Football Federation
+Group E,Ecuador,7,DF,Pervis Estupiñán,FALSE,1998-01-21,28,54,5,Milan,Italian Football Federation
+Group E,Ecuador,8,MF,Anthony Valencia,FALSE,2003-07-21,22,3,1,Antwerp,Royal Belgian Football Association
+Group E,Ecuador,9,FW,John Yeboah,FALSE,2000-06-23,25,23,3,Venezia,Italian Football Federation
+Group E,Ecuador,10,MF,Kendry Páez,FALSE,2007-05-04,19,26,2,River Plate,Argentine Football Association
+Group E,Ecuador,11,FW,Kevin Rodríguez,FALSE,2000-03-04,26,31,2,Union Saint-Gilloise,Royal Belgian Football Association
+Group E,Ecuador,12,GK,Moisés Ramírez,FALSE,2000-09-09,25,7,0,Kifisia,Hellenic Football Federation
+Group E,Ecuador,13,FW,Enner Valencia,TRUE,1989-11-04,36,105,49,Pachuca,Mexican Football Federation
+Group E,Ecuador,14,MF,Alan Minda,FALSE,2003-05-14,23,20,2,Atlético Mineiro,Brazilian Football Confederation
+Group E,Ecuador,15,MF,Pedro Vite,FALSE,2002-03-09,24,17,1,Pumas UNAM,Mexican Football Federation
+Group E,Ecuador,16,FW,Jordy Caicedo,FALSE,1997-11-18,28,20,4,Huracán,Argentine Football Association
+Group E,Ecuador,17,DF,Ángelo Preciado,FALSE,1998-02-18,28,55,0,Atlético Mineiro,Brazilian Football Confederation
+Group E,Ecuador,18,MF,Denil Castillo,FALSE,2004-03-24,22,5,0,Midtjylland,Danish Football Association
+Group E,Ecuador,19,FW,Gonzalo Plata,FALSE,2000-11-01,25,50,8,Flamengo,Brazilian Football Confederation
+Group E,Ecuador,20,FW,Nilson Angulo,FALSE,2003-06-19,22,14,2,Sunderland,The Football Association
+Group E,Ecuador,21,MF,Alan Franco,FALSE,1998-08-21,27,58,1,Atlético Mineiro,Brazilian Football Confederation
+Group E,Ecuador,22,GK,Gonzalo Valle,FALSE,1996-02-28,30,4,0,LDU Quito,Ecuadorian Football Federation
+Group E,Ecuador,23,MF,Moisés Caicedo,FALSE,2001-11-02,24,61,3,Chelsea,The Football Association
+Group E,Ecuador,24,FW,Jeremy Arévalo,FALSE,2005-03-19,21,4,0,VfB Stuttgart,German Football Association
+Group E,Ecuador,25,DF,Jackson Porozo,FALSE,2000-08-04,25,10,1,Tijuana,Mexican Football Federation
+Group E,Ecuador,26,DF,Yaimar Medina,FALSE,2004-11-05,21,6,0,Genk,Royal Belgian Football Association
+Group E,Germany,1,GK,Manuel Neuer,FALSE,1986-03-27,40,124,0,Bayern Munich,German Football Association
+Group E,Germany,2,DF,Antonio Rüdiger,FALSE,1993-03-03,33,82,3,Real Madrid,Royal Spanish Football Federation
+Group E,Germany,3,DF,Waldemar Anton,FALSE,1996-07-20,29,13,0,Borussia Dortmund,German Football Association
+Group E,Germany,4,DF,Jonathan Tah,FALSE,1996-02-11,30,47,1,Bayern Munich,German Football Association
+Group E,Germany,5,MF,Aleksandar Pavlović,FALSE,2004-05-03,22,11,1,Bayern Munich,German Football Association
+Group E,Germany,6,DF,Joshua Kimmich,TRUE,1995-02-08,31,110,10,Bayern Munich,German Football Association
+Group E,Germany,7,FW,Kai Havertz,FALSE,1999-06-11,27,58,22,Arsenal,The Football Association
+Group E,Germany,8,MF,Leon Goretzka,FALSE,1995-02-06,31,70,15,Bayern Munich,German Football Association
+Group E,Germany,9,MF,Jamie Leweling,FALSE,2001-02-26,25,5,1,VfB Stuttgart,German Football Association
+Group E,Germany,10,MF,Jamal Musiala,FALSE,2003-02-26,23,42,9,Bayern Munich,German Football Association
+Group E,Germany,11,FW,Nick Woltemade,FALSE,2002-02-14,24,11,4,Newcastle United,The Football Association
+Group E,Germany,12,GK,Oliver Baumann,FALSE,1990-06-02,36,13,0,TSG Hoffenheim,German Football Association
+Group E,Germany,13,MF,Pascal Groß,FALSE,1991-06-15,34,18,1,Brighton & Hove Albion,The Football Association
+Group E,Germany,14,FW,Maximilian Beier,FALSE,2002-10-17,23,9,0,Borussia Dortmund,German Football Association
+Group E,Germany,15,DF,Nico Schlotterbeck,FALSE,1999-12-01,26,27,0,Borussia Dortmund,German Football Association
+Group E,Germany,16,MF,Angelo Stiller,FALSE,2001-04-04,25,8,0,VfB Stuttgart,German Football Association
+Group E,Germany,17,MF,Florian Wirtz,FALSE,2003-05-03,23,41,11,Liverpool,The Football Association
+Group E,Germany,18,DF,Nathaniel Brown,FALSE,2003-06-16,22,5,0,Eintracht Frankfurt,German Football Association
+Group E,Germany,19,MF,Leroy Sané,FALSE,1996-01-11,30,76,17,Galatasaray,Turkish Football Federation
+Group E,Germany,20,MF,Nadiem Amiri,FALSE,1996-10-27,29,11,1,Mainz 05,German Football Association
+Group E,Germany,21,GK,Alexander Nübel,FALSE,1996-09-30,29,3,0,VfB Stuttgart,German Football Association
+Group E,Germany,22,DF,David Raum,FALSE,1998-04-22,28,37,1,RB Leipzig,German Football Association
+Group E,Germany,23,MF,Felix Nmecha,FALSE,2000-10-10,25,8,1,Borussia Dortmund,German Football Association
+Group E,Germany,24,DF,Malick Thiaw,FALSE,2001-08-08,24,5,0,Newcastle United,The Football Association
+Group E,Germany,25,MF,Assan Ouédraogo,FALSE,2006-05-09,20,1,1,RB Leipzig,German Football Association
+Group E,Germany,26,FW,Deniz Undav,FALSE,1996-07-19,29,9,6,VfB Stuttgart,German Football Association
+Group E,Ivory Coast,1,GK,Yahia Fofana,FALSE,2000-08-21,25,35,0,Çaykur Rizespor,Turkish Football Federation
+Group E,Ivory Coast,2,DF,Ousmane Diomande,FALSE,2003-12-04,22,15,1,Sporting CP,Portuguese Football Federation
+Group E,Ivory Coast,3,DF,Ghislain Konan,FALSE,1995-12-27,30,54,0,Gil Vicente,Portuguese Football Federation
+Group E,Ivory Coast,4,MF,Jean Michaël Seri,FALSE,1991-07-19,34,65,4,Maribor,Football Association of Slovenia
+Group E,Ivory Coast,5,DF,Wilfried Singo,FALSE,2000-12-25,25,34,1,Galatasaray,Turkish Football Federation
+Group E,Ivory Coast,6,MF,Seko Fofana,FALSE,1995-05-07,31,33,7,Porto,Portuguese Football Federation
+Group E,Ivory Coast,7,DF,Odilon Kossounou,FALSE,2001-01-04,25,36,0,Atalanta,Italian Football Federation
+Group E,Ivory Coast,8,MF,Franck Kessié,TRUE,1996-12-19,29,102,15,Al-Ahli,Saudi Arabian Football Federation
+Group E,Ivory Coast,9,FW,Ange-Yoan Bonny,FALSE,2003-10-25,22,1,0,Inter Milan,Italian Football Federation
+Group E,Ivory Coast,10,FW,Simon Adingra,FALSE,2002-01-01,24,29,5,Monaco,French Football Federation
+Group E,Ivory Coast,11,FW,Yan Diomande,FALSE,2006-11-14,19,10,3,RB Leipzig,German Football Association
+Group E,Ivory Coast,12,FW,Elye Wahi,FALSE,2003-01-02,23,2,0,Nice,French Football Federation
+Group E,Ivory Coast,13,DF,Christopher Opéri,FALSE,1997-04-29,29,12,0,İstanbul Başakşehir,Turkish Football Federation
+Group E,Ivory Coast,14,FW,Oumar Diakité,FALSE,2003-12-20,22,30,6,Cercle Brugge,Royal Belgian Football Association
+Group E,Ivory Coast,15,FW,Amad Diallo,FALSE,2002-07-11,23,19,6,Manchester United,The Football Association
+Group E,Ivory Coast,16,GK,Mohamed Koné,FALSE,2002-03-07,24,0,0,Charleroi,Royal Belgian Football Association
+Group E,Ivory Coast,17,DF,Guéla Doué,FALSE,2002-10-17,23,20,3,Strasbourg,French Football Federation
+Group E,Ivory Coast,18,MF,Ibrahim Sangaré,FALSE,1997-12-02,28,57,12,Nottingham Forest,The Football Association
+Group E,Ivory Coast,19,FW,Nicolas Pépé,FALSE,1995-05-29,31,56,12,Villarreal,Royal Spanish Football Federation
+Group E,Ivory Coast,20,DF,Emmanuel Agbadou,FALSE,1997-06-17,28,20,2,Beşiktaş,Turkish Football Federation
+Group E,Ivory Coast,21,DF,Evan Ndicka,FALSE,1999-08-20,26,28,0,Roma,Italian Football Federation
+Group E,Ivory Coast,22,FW,Evann Guessand,FALSE,2001-07-01,24,21,4,Crystal Palace,The Football Association
+Group E,Ivory Coast,23,GK,Alban Lafont,FALSE,1999-01-23,27,4,0,Panathinaikos,Hellenic Football Federation
+Group E,Ivory Coast,24,FW,Bazoumana Touré,FALSE,2006-03-02,20,6,2,TSG Hoffenheim,German Football Association
+Group E,Ivory Coast,25,MF,Parfait Guiagon,FALSE,2001-02-22,25,5,0,Charleroi,Royal Belgian Football Association
+Group E,Ivory Coast,26,MF,Christ Inao Oulaï,FALSE,2006-04-06,20,9,0,Trabzonspor,Turkish Football Federation
+Group F,Japan,1,GK,Zion Suzuki,FALSE,2002-08-21,23,24,0,Parma,Italian Football Federation
+Group F,Japan,2,DF,Yukinari Sugawara,FALSE,2000-06-28,25,21,2,Werder Bremen,German Football Association
+Group F,Japan,3,DF,Shōgo Taniguchi,FALSE,1991-07-15,34,38,1,Sint-Truiden,Royal Belgian Football Association
+Group F,Japan,4,DF,Kō Itakura,TRUE,1997-01-27,29,40,2,Ajax,Royal Dutch Football Association
+Group F,Japan,5,DF,Yūto Nagatomo,FALSE,1986-09-12,39,145,4,FC Tokyo,Japan Football Association
+Group F,Japan,6,FW,Shūto Machino,FALSE,1999-09-30,26,14,5,Borussia Mönchengladbach,German Football Association
+Group F,Japan,7,MF,Ao Tanaka,FALSE,1998-09-10,27,38,8,Leeds United,The Football Association
+Group F,Japan,8,MF,Takefusa Kubo,FALSE,2001-06-04,25,49,7,Real Sociedad,Royal Spanish Football Federation
+Group F,Japan,9,FW,Keisuke Gotō,FALSE,2005-06-03,21,4,0,Sint-Truiden,Royal Belgian Football Association
+Group F,Japan,10,MF,Ritsu Dōan,FALSE,1998-06-16,27,65,11,Eintracht Frankfurt,German Football Association
+Group F,Japan,11,MF,Daizen Maeda,FALSE,1997-10-20,28,27,4,Celtic,Scottish Football Association
+Group F,Japan,12,GK,Keisuke Ōsako,FALSE,1999-07-28,26,11,0,Sanfrecce Hiroshima,Japan Football Association
+Group F,Japan,13,MF,Keito Nakamura,FALSE,2000-07-28,25,25,10,Reims,French Football Federation
+Group F,Japan,14,MF,Junya Itō,FALSE,1993-03-09,33,69,15,Genk,Royal Belgian Football Association
+Group F,Japan,15,MF,Daichi Kamada,FALSE,1996-08-05,29,49,12,Crystal Palace,The Football Association
+Group F,Japan,16,DF,Tsuyoshi Watanabe,FALSE,1997-02-05,29,11,0,Feyenoord,Royal Dutch Football Association
+Group F,Japan,17,MF,Yuito Suzuki,FALSE,2001-10-25,24,6,0,SC Freiburg,German Football Association
+Group F,Japan,18,FW,Ayase Ueda,FALSE,1998-08-28,27,39,16,Feyenoord,Royal Dutch Football Association
+Group F,Japan,19,FW,Kōki Ogawa,FALSE,1997-08-08,28,15,11,NEC,Royal Dutch Football Association
+Group F,Japan,20,DF,Ayumu Seko,FALSE,2000-06-07,26,14,0,Le Havre,French Football Federation
+Group F,Japan,21,DF,Hiroki Itō,FALSE,1999-05-12,27,24,1,Bayern Munich,German Football Association
+Group F,Japan,22,DF,Takehiro Tomiyasu,FALSE,1998-11-05,27,43,1,Ajax,Royal Dutch Football Association
+Group F,Japan,23,GK,Tomoki Hayakawa,FALSE,1999-03-03,27,4,0,Kashima Antlers,Japan Football Association
+Group F,Japan,24,MF,Kaishū Sano,FALSE,2000-12-30,25,13,0,Mainz 05,German Football Association
+Group F,Japan,25,DF,Junnosuke Suzuki,FALSE,2003-07-12,22,6,0,Copenhagen,Danish Football Association
+Group F,Japan,26,FW,Kento Shiogai,FALSE,2005-03-26,21,2,0,VfL Wolfsburg,German Football Association
+Group F,Netherlands,1,GK,Bart Verbruggen,FALSE,2002-08-18,23,29,0,Brighton & Hove Albion,The Football Association
+Group F,Netherlands,2,DF,Lutsharel Geertruida,FALSE,2000-07-18,25,21,0,Sunderland,The Football Association
+Group F,Netherlands,3,MF,Marten de Roon,FALSE,1991-03-29,35,43,1,Atalanta,Italian Football Federation
+Group F,Netherlands,4,DF,Virgil van Dijk,TRUE,1991-07-08,34,92,12,Liverpool,The Football Association
+Group F,Netherlands,5,DF,Nathan Aké,FALSE,1995-02-18,31,59,5,Manchester City,The Football Association
+Group F,Netherlands,6,DF,Jan Paul van Hecke,FALSE,2000-06-08,26,12,0,Brighton & Hove Albion,The Football Association
+Group F,Netherlands,7,MF,Justin Kluivert,FALSE,1999-05-05,27,12,0,Bournemouth,The Football Association
+Group F,Netherlands,8,MF,Ryan Gravenberch,FALSE,2002-05-16,24,27,1,Liverpool,The Football Association
+Group F,Netherlands,9,FW,Wout Weghorst,FALSE,1992-08-07,33,52,14,Ajax,Royal Dutch Football Association
+Group F,Netherlands,10,FW,Memphis Depay,FALSE,1994-02-13,32,109,55,Corinthians,Brazilian Football Confederation
+Group F,Netherlands,11,FW,Cody Gakpo,FALSE,1999-05-07,27,50,21,Liverpool,The Football Association
+Group F,Netherlands,12,DF,Mats Wieffer,FALSE,1999-11-16,26,15,1,Brighton & Hove Albion,The Football Association
+Group F,Netherlands,13,GK,Robin Roefs,FALSE,2003-01-17,23,1,0,Sunderland,The Football Association
+Group F,Netherlands,14,MF,Tijjani Reijnders,FALSE,1998-07-29,27,32,7,Manchester City,The Football Association
+Group F,Netherlands,15,DF,Micky van de Ven,FALSE,2001-04-19,25,21,1,Tottenham Hotspur,The Football Association
+Group F,Netherlands,16,MF,Guus Til,FALSE,1997-12-22,28,7,1,PSV Eindhoven,Royal Dutch Football Association
+Group F,Netherlands,17,FW,Noa Lang,FALSE,1999-06-17,26,15,3,Galatasaray,Turkish Football Federation
+Group F,Netherlands,18,FW,Donyell Malen,FALSE,1999-01-19,27,53,13,Roma,Italian Football Federation
+Group F,Netherlands,19,FW,Brian Brobbey,FALSE,2002-02-01,24,12,1,Sunderland,The Football Association
+Group F,Netherlands,20,MF,Teun Koopmeiners,FALSE,1998-02-28,28,28,3,Juventus,Italian Football Federation
+Group F,Netherlands,21,MF,Frenkie de Jong,FALSE,1997-05-12,29,66,2,Barcelona,Royal Spanish Football Federation
+Group F,Netherlands,22,DF,Denzel Dumfries,FALSE,1996-04-18,30,72,11,Inter Milan,Italian Football Federation
+Group F,Netherlands,23,GK,Mark Flekken,FALSE,1993-06-13,32,12,0,Bayer Leverkusen,German Football Association
+Group F,Netherlands,24,FW,Crysencio Summerville,FALSE,2001-10-30,24,2,0,West Ham United,The Football Association
+Group F,Netherlands,25,DF,Jorrel Hato,FALSE,2006-03-07,20,8,0,Chelsea,The Football Association
+Group F,Netherlands,26,MF,Quinten Timber,FALSE,2001-06-17,24,11,1,Marseille,French Football Federation
+Group F,Sweden,1,GK,Jacob Widell Zetterström,FALSE,1998-07-11,27,3,0,Derby County,The Football Association
+Group F,Sweden,2,DF,Gustaf Lagerbielke,FALSE,2000-04-10,26,11,2,Braga,Portuguese Football Federation
+Group F,Sweden,3,DF,Victor Lindelöf,TRUE,1994-07-17,31,76,3,Aston Villa,The Football Association
+Group F,Sweden,4,DF,Isak Hien,FALSE,1999-01-13,27,29,0,Atalanta,Italian Football Federation
+Group F,Sweden,5,DF,Gabriel Gudmundsson,FALSE,1999-04-29,27,24,0,Leeds United,The Football Association
+Group F,Sweden,6,DF,Herman Johansson,FALSE,1997-10-16,28,3,0,FC Dallas,United States Soccer Federation
+Group F,Sweden,7,MF,Lucas Bergvall,FALSE,2006-02-02,20,10,0,Tottenham Hotspur,The Football Association
+Group F,Sweden,8,DF,Daniel Svensson,FALSE,2002-02-12,24,13,0,Borussia Dortmund,German Football Association
+Group F,Sweden,9,FW,Alexander Isak,FALSE,1999-09-21,26,58,17,Liverpool,The Football Association
+Group F,Sweden,10,MF,Benjamin Nygren,FALSE,2001-07-08,24,11,3,Celtic,Scottish Football Association
+Group F,Sweden,11,FW,Anthony Elanga,FALSE,2002-04-27,24,30,6,Newcastle United,The Football Association
+Group F,Sweden,12,GK,Viktor Johansson,FALSE,1998-09-14,27,12,0,Stoke City,The Football Association
+Group F,Sweden,13,MF,Ken Sema,FALSE,1993-09-30,32,33,5,Pafos,Cyprus Football Association
+Group F,Sweden,14,DF,Hjalmar Ekdal,FALSE,1998-10-21,27,13,0,Burnley,The Football Association
+Group F,Sweden,15,DF,Carl Starfelt,FALSE,1995-06-01,31,18,0,Celta Vigo,Royal Spanish Football Federation
+Group F,Sweden,16,MF,Jesper Karlström,FALSE,1995-06-21,30,25,0,Udinese,Italian Football Federation
+Group F,Sweden,17,FW,Viktor Gyökeres,FALSE,1998-06-04,28,33,20,Arsenal,The Football Association
+Group F,Sweden,18,MF,Yasin Ayari,FALSE,2003-10-06,22,21,3,Brighton & Hove Albion,The Football Association
+Group F,Sweden,19,MF,Mattias Svanberg,FALSE,1999-01-05,27,41,2,VfL Wolfsburg,German Football Association
+Group F,Sweden,20,DF,Eric Smith,FALSE,1997-01-08,29,2,0,FC St. Pauli,German Football Association
+Group F,Sweden,21,DF,Alexander Bernhardsson,FALSE,1998-09-08,27,11,0,Holstein Kiel,German Football Association
+Group F,Sweden,22,MF,Besfort Zeneli,FALSE,2002-11-21,23,8,0,Union Saint-Gilloise,Royal Belgian Football Association
+Group F,Sweden,23,GK,Kristoffer Nordfeldt,FALSE,1989-06-23,36,21,0,AIK,Swedish Football Association
+Group F,Sweden,24,DF,Elliot Stroud,FALSE,2002-06-22,23,1,0,Mjällby AIF,Swedish Football Association
+Group F,Sweden,25,FW,Gustaf Nilsson,FALSE,1997-05-23,29,10,4,Club Brugge,Royal Belgian Football Association
+Group F,Sweden,26,FW,Taha Ali,FALSE,1998-07-01,27,2,0,Malmö FF,Swedish Football Association
+Group F,Tunisia,1,GK,Mouhib Chamakh,FALSE,2001-08-25,24,3,0,Club Africain,Tunisian Football Federation
+Group F,Tunisia,2,DF,Ali Abdi,FALSE,1993-12-20,32,46,7,Nice,French Football Federation
+Group F,Tunisia,3,DF,Montassar Talbi,FALSE,1998-05-26,28,64,4,Lorient,French Football Federation
+Group F,Tunisia,4,DF,Omar Rekik,FALSE,2001-12-20,24,6,0,Maribor,Football Association of Slovenia
+Group F,Tunisia,5,DF,Adem Arous,FALSE,2004-07-17,21,2,0,Kasımpaşa,Turkish Football Federation
+Group F,Tunisia,6,DF,Dylan Bronn,FALSE,1995-06-19,30,52,2,Servette,Swiss Football Association
+Group F,Tunisia,7,FW,Elias Achouri,FALSE,1999-02-10,27,30,4,Copenhagen,Danish Football Association
+Group F,Tunisia,8,FW,Elias Saad,FALSE,1999-12-27,26,15,4,Hannover 96,German Football Association
+Group F,Tunisia,9,FW,Hazem Mastouri,FALSE,1997-06-18,28,19,4,Dynamo Makhachkala,Russian Football Union
+Group F,Tunisia,10,MF,Hannibal Mejbri,FALSE,2003-01-21,23,45,1,Burnley,The Football Association
+Group F,Tunisia,11,MF,Ismaël Gharbi,FALSE,2004-04-10,22,17,2,FC Augsburg,German Football Association
+Group F,Tunisia,12,DF,Mortadha Ben Ouanes,FALSE,1994-07-02,31,18,0,Kasımpaşa,Turkish Football Federation
+Group F,Tunisia,13,MF,Rani Khedira,FALSE,1994-01-27,32,3,0,Union Berlin,German Football Association
+Group F,Tunisia,14,MF,Khalil Ayari,FALSE,2005-02-02,21,4,0,Paris Saint-Germain,French Football Federation
+Group F,Tunisia,15,MF,Hadj Mahmoud,FALSE,2000-04-24,26,9,0,Lugano,Swiss Football Association
+Group F,Tunisia,16,GK,Aymen Dahmen,FALSE,1997-01-28,29,37,0,CS Sfaxien,Tunisian Football Federation
+Group F,Tunisia,17,MF,Ellyes Skhiri,TRUE,1995-05-10,31,83,4,Eintracht Frankfurt,German Football Association
+Group F,Tunisia,18,FW,Rayan Elloumi,FALSE,2007-09-17,18,4,0,Vancouver Whitecaps FC,Canadian Soccer Association
+Group F,Tunisia,19,FW,Firas Chaouat,FALSE,1996-05-08,30,30,6,Club Africain,Tunisian Football Federation
+Group F,Tunisia,20,DF,Yan Valery,FALSE,1999-02-22,27,22,0,Young Boys,Swiss Football Association
+Group F,Tunisia,21,DF,Mohamed Amine Ben Hamida,FALSE,1995-12-15,30,13,0,Espérance de Tunis,Tunisian Football Federation
+Group F,Tunisia,22,GK,Sabri Ben Hessen,FALSE,1996-06-13,29,2,0,Étoile du Sahel,Tunisian Football Federation
+Group F,Tunisia,23,DF,Moutaz Neffati,FALSE,2004-09-04,21,5,0,IFK Norrköping,Swedish Football Association
+Group F,Tunisia,24,DF,Raed Chikhaoui,FALSE,2004-06-09,22,0,0,US Monastir,Tunisian Football Federation
+Group F,Tunisia,25,MF,Anis Ben Slimane,FALSE,2001-03-16,25,41,4,Norwich City,The Football Association
+Group F,Tunisia,26,MF,Sebastian Tounekti,FALSE,2002-07-13,23,12,1,Celtic,Scottish Football Association
+Group G,Belgium,1,GK,Thibaut Courtois,FALSE,1992-05-11,34,109,0,Real Madrid,Royal Spanish Football Federation
+Group G,Belgium,2,DF,Zeno Debast,FALSE,2003-10-24,22,26,1,Sporting CP,Portuguese Football Federation
+Group G,Belgium,3,DF,Arthur Theate,FALSE,2000-05-25,26,33,1,Eintracht Frankfurt,German Football Association
+Group G,Belgium,4,DF,Brandon Mechele,FALSE,1993-01-28,33,9,1,Club Brugge,Royal Belgian Football Association
+Group G,Belgium,5,DF,Maxim De Cuyper,FALSE,2000-12-22,25,19,4,Brighton & Hove Albion,The Football Association
+Group G,Belgium,6,MF,Axel Witsel,FALSE,1989-01-12,37,138,12,Girona,Royal Spanish Football Federation
+Group G,Belgium,7,MF,Kevin De Bruyne,FALSE,1991-06-28,34,119,37,Napoli,Italian Football Federation
+Group G,Belgium,8,MF,Youri Tielemans,TRUE,1997-05-07,29,85,13,Aston Villa,The Football Association
+Group G,Belgium,9,FW,Romelu Lukaku,FALSE,1993-05-13,33,126,90,Napoli,Italian Football Federation
+Group G,Belgium,10,FW,Leandro Trossard,FALSE,1994-12-04,31,51,12,Arsenal,The Football Association
+Group G,Belgium,11,FW,Jérémy Doku,FALSE,2002-05-27,24,43,7,Manchester City,The Football Association
+Group G,Belgium,12,GK,Senne Lammens,FALSE,2002-07-07,23,2,0,Manchester United,The Football Association
+Group G,Belgium,13,GK,Mike Penders,FALSE,2005-07-31,20,0,0,Strasbourg,French Football Federation
+Group G,Belgium,14,FW,Dodi Lukébakio,FALSE,1997-09-24,28,30,6,Benfica,Portuguese Football Federation
+Group G,Belgium,15,DF,Thomas Meunier,FALSE,1991-09-12,34,80,10,Lille,French Football Federation
+Group G,Belgium,16,DF,Koni De Winter,FALSE,2002-06-12,23,8,0,Milan,Italian Football Federation
+Group G,Belgium,17,FW,Charles De Ketelaere,FALSE,2001-03-10,25,30,6,Atalanta,Italian Football Federation
+Group G,Belgium,18,DF,Joaquin Seys,FALSE,2005-03-28,21,5,0,Club Brugge,Royal Belgian Football Association
+Group G,Belgium,19,MF,Diego Moreira,FALSE,2004-08-06,21,3,0,Strasbourg,French Football Federation
+Group G,Belgium,20,MF,Hans Vanaken,FALSE,1992-08-24,33,34,7,Club Brugge,Royal Belgian Football Association
+Group G,Belgium,21,DF,Timothy Castagne,FALSE,1995-12-05,30,63,2,Fulham,The Football Association
+Group G,Belgium,22,MF,Alexis Saelemaekers,FALSE,1999-06-27,26,24,2,Milan,Italian Football Federation
+Group G,Belgium,23,MF,Nicolas Raskin,FALSE,2001-02-23,25,13,2,Rangers,Scottish Football Association
+Group G,Belgium,24,MF,Amadou Onana,FALSE,2001-08-16,24,29,1,Aston Villa,The Football Association
+Group G,Belgium,25,DF,Nathan Ngoy,FALSE,2003-06-10,23,4,0,Lille,French Football Federation
+Group G,Belgium,26,FW,Matias Fernandez-Pardo,FALSE,2005-02-03,21,2,0,Lille,French Football Federation
+Group G,Egypt,1,GK,Mohamed El Shenawy,FALSE,1988-12-18,37,76,0,Al Ahly,Egyptian Football Association
+Group G,Egypt,2,DF,Yasser Ibrahim,FALSE,1993-02-10,33,17,1,Al Ahly,Egyptian Football Association
+Group G,Egypt,3,DF,Mohamed Hany,FALSE,1996-02-02,30,42,0,Al Ahly,Egyptian Football Association
+Group G,Egypt,4,DF,Hossam Abdelmaguid,FALSE,2001-04-30,25,13,0,Zamalek,Egyptian Football Association
+Group G,Egypt,5,DF,Ramy Rabia,FALSE,1993-05-20,33,44,5,Al Ain,United Arab Emirates Football Association
+Group G,Egypt,6,DF,Mohamed Abdelmonem,FALSE,1999-02-01,27,36,3,Nice,French Football Federation
+Group G,Egypt,7,FW,Trézéguet,FALSE,1994-10-01,31,96,23,Al Ahly,Egyptian Football Association
+Group G,Egypt,8,MF,Emam Ashour,FALSE,1998-02-20,28,29,0,Al Ahly,Egyptian Football Association
+Group G,Egypt,9,FW,Hamza Abdelkarim,FALSE,2008-01-01,18,2,0,Barcelona B,Royal Spanish Football Federation
+Group G,Egypt,10,FW,Mohamed Salah,TRUE,1992-06-15,33,116,67,Liverpool,The Football Association
+Group G,Egypt,11,MF,Mostafa Ziko,FALSE,1997-04-27,29,2,2,Pyramids,Egyptian Football Association
+Group G,Egypt,12,FW,Haissem Hassan,FALSE,2002-02-08,24,4,0,Oviedo,Royal Spanish Football Federation
+Group G,Egypt,13,DF,Ahmed Fatouh,FALSE,1998-03-22,28,39,1,Zamalek,Egyptian Football Association
+Group G,Egypt,14,MF,Hamdy Fathy,FALSE,1994-09-29,31,63,3,Al-Wakrah,Qatar Football Association
+Group G,Egypt,15,DF,Karim Hafez,FALSE,1996-03-12,30,9,0,Pyramids,Egyptian Football Association
+Group G,Egypt,16,GK,El Mahdy Soliman,FALSE,1987-06-08,39,0,0,Zamalek,Egyptian Football Association
+Group G,Egypt,17,MF,Mohanad Lasheen,FALSE,1996-05-29,30,23,0,Pyramids,Egyptian Football Association
+Group G,Egypt,18,MF,Nabil Emad,FALSE,1996-04-06,30,12,0,Al-Najma,Saudi Arabian Football Federation
+Group G,Egypt,19,MF,Marwan Attia,FALSE,1998-08-01,27,34,1,Al Ahly,Egyptian Football Association
+Group G,Egypt,20,FW,Ibrahim Adel,FALSE,2001-04-23,25,24,3,Nordsjælland,Danish Football Association
+Group G,Egypt,21,MF,Mahmoud Saber,FALSE,2001-07-30,24,15,1,ZED,Egyptian Football Association
+Group G,Egypt,22,FW,Omar Marmoush,FALSE,1999-02-07,27,50,11,Manchester City,The Football Association
+Group G,Egypt,23,GK,Mostafa Shobeir,FALSE,2000-05-15,26,9,0,Al Ahly,Egyptian Football Association
+Group G,Egypt,24,DF,Tarek Alaa,FALSE,2002-01-05,24,3,0,ZED,Egyptian Football Association
+Group G,Egypt,25,FW,Zizo,FALSE,1996-01-10,30,63,5,Al Ahly,Egyptian Football Association
+Group G,Egypt,26,GK,Mohamed Alaa,FALSE,1999-01-01,27,0,0,El Gouna,Egyptian Football Association
+Group G,Iran,1,GK,Alireza Beiranvand,FALSE,1992-09-21,33,86,0,Tractor,Football Federation Islamic Republic of Iran
+Group G,Iran,2,DF,Saleh Hardani,FALSE,1998-12-26,27,18,1,Esteghlal,Football Federation Islamic Republic of Iran
+Group G,Iran,3,DF,Ehsan Hajsafi,TRUE,1990-02-25,36,146,7,Sepahan,Football Federation Islamic Republic of Iran
+Group G,Iran,4,DF,Shojae Khalilzadeh,FALSE,1989-05-14,37,58,2,Tractor,Football Federation Islamic Republic of Iran
+Group G,Iran,5,DF,Milad Mohammadi,FALSE,1993-09-29,32,76,1,Persepolis,Football Federation Islamic Republic of Iran
+Group G,Iran,6,MF,Saeid Ezatolahi,FALSE,1996-10-01,29,83,2,Shabab Al Ahli,United Arab Emirates Football Association
+Group G,Iran,7,MF,Alireza Jahanbakhsh,FALSE,1993-08-11,32,98,17,Dender,Royal Belgian Football Association
+Group G,Iran,8,MF,Mohammad Mohebi,FALSE,1998-12-20,27,37,14,Rostov,Russian Football Union
+Group G,Iran,9,FW,Mehdi Taremi,FALSE,1992-07-18,33,105,60,Olympiacos,Hellenic Football Federation
+Group G,Iran,10,FW,Mehdi Ghayedi,FALSE,1998-12-05,27,30,10,Al Nasr,United Arab Emirates Football Association
+Group G,Iran,11,FW,Ali Alipour,FALSE,1995-11-11,30,14,1,Persepolis,Football Federation Islamic Republic of Iran
+Group G,Iran,12,GK,Payam Niazmand,FALSE,1995-04-06,31,15,0,Persepolis,Football Federation Islamic Republic of Iran
+Group G,Iran,13,DF,Hossein Kanaanizadegan,FALSE,1994-03-23,32,65,6,Persepolis,Football Federation Islamic Republic of Iran
+Group G,Iran,14,MF,Saman Ghoddos,FALSE,1993-09-06,32,68,3,Kalba,United Arab Emirates Football Association
+Group G,Iran,15,MF,Rouzbeh Cheshmi,FALSE,1993-07-24,32,40,3,Esteghlal,Football Federation Islamic Republic of Iran
+Group G,Iran,16,MF,Mahdi Torabi,FALSE,1994-09-10,31,52,7,Tractor,Football Federation Islamic Republic of Iran
+Group G,Iran,17,DF,Arya Yousefi,FALSE,2002-04-22,24,14,1,Sepahan,Football Federation Islamic Republic of Iran
+Group G,Iran,18,FW,Amirhossein Hosseinzadeh,FALSE,2000-10-30,25,18,5,Tractor,Football Federation Islamic Republic of Iran
+Group G,Iran,19,DF,Ali Nemati,FALSE,1996-02-08,30,18,0,Foolad,Football Federation Islamic Republic of Iran
+Group G,Iran,20,FW,Shahriyar Moghanlou,FALSE,1994-12-21,31,21,2,Kalba,United Arab Emirates Football Association
+Group G,Iran,21,MF,Mohammad Ghorbani,FALSE,2001-10-07,24,16,0,Al Wahda,United Arab Emirates Football Association
+Group G,Iran,22,GK,Hossein Hosseini,FALSE,1992-06-30,33,13,0,Sepahan,Football Federation Islamic Republic of Iran
+Group G,Iran,23,DF,Ramin Rezaeian,FALSE,1990-03-21,36,74,8,Foolad,Football Federation Islamic Republic of Iran
+Group G,Iran,24,FW,Dennis Eckert,FALSE,1997-01-09,29,0,0,Standard Liège,Royal Belgian Football Association
+Group G,Iran,25,DF,Danial Eiri,FALSE,2003-10-26,22,0,0,Malavan,Football Federation Islamic Republic of Iran
+Group G,Iran,26,MF,Amirmohammad Razzaghinia,FALSE,2006-04-11,20,4,0,Esteghlal,Football Federation Islamic Republic of Iran
+Group G,New Zealand,1,GK,Max Crocombe,FALSE,1993-08-12,32,24,0,Millwall,The Football Association
+Group G,New Zealand,2,DF,Tim Payne,FALSE,1994-01-10,32,51,3,Wellington Phoenix,New Zealand Football
+Group G,New Zealand,3,DF,Francis de Vries,FALSE,1994-11-28,31,20,1,Auckland FC,New Zealand Football
+Group G,New Zealand,4,DF,Tyler Bindon,FALSE,2005-01-27,21,25,3,Sheffield United,The Football Association
+Group G,New Zealand,5,DF,Michael Boxall,FALSE,1988-08-18,37,63,1,Minnesota United FC,United States Soccer Federation
+Group G,New Zealand,6,MF,Joe Bell,FALSE,1999-04-27,27,32,1,Viking,Norwegian Football Federation
+Group G,New Zealand,7,FW,Logan Rogerson,FALSE,1998-05-28,28,18,2,Auckland FC,New Zealand Football
+Group G,New Zealand,8,MF,Marko Stamenić,FALSE,2002-02-19,24,39,3,Swansea City,Football Association of Wales
+Group G,New Zealand,9,FW,Chris Wood,TRUE,1991-12-07,34,90,45,Nottingham Forest,The Football Association
+Group G,New Zealand,10,MF,Sarpreet Singh,FALSE,1999-02-20,27,28,3,Wellington Phoenix,New Zealand Football
+Group G,New Zealand,11,MF,Elijah Just,FALSE,2000-05-01,26,44,9,Motherwell,Scottish Football Association
+Group G,New Zealand,12,GK,Alex Paulsen,FALSE,2002-07-04,23,8,0,Lechia Gdańsk,Polish Football Association
+Group G,New Zealand,13,DF,Liberato Cacace,FALSE,2000-09-27,25,37,1,Wrexham,Football Association of Wales
+Group G,New Zealand,14,MF,Alex Rufer,FALSE,1996-06-12,29,26,0,Wellington Phoenix,New Zealand Football
+Group G,New Zealand,15,DF,Nando Pijnaker,FALSE,1999-02-25,27,25,0,Auckland FC,New Zealand Football
+Group G,New Zealand,16,DF,Finn Surman,FALSE,2003-09-23,22,19,2,Portland Timbers,United States Soccer Federation
+Group G,New Zealand,17,FW,Kosta Barbarouses,FALSE,1990-02-19,36,76,10,Western Sydney Wanderers,Football Australia
+Group G,New Zealand,18,FW,Ben Waine,FALSE,2001-06-11,25,31,9,Port Vale,The Football Association
+Group G,New Zealand,19,MF,Ben Old,FALSE,2002-08-13,23,24,2,Saint-Étienne,French Football Federation
+Group G,New Zealand,20,MF,Callum McCowatt,FALSE,1999-04-30,27,32,4,Silkeborg,Danish Football Association
+Group G,New Zealand,21,FW,Jesse Randall,FALSE,2002-08-19,23,11,2,Auckland FC,New Zealand Football
+Group G,New Zealand,22,GK,Michael Woud,FALSE,1999-01-16,27,6,0,Auckland FC,New Zealand Football
+Group G,New Zealand,23,MF,Ryan Thomas,FALSE,1994-12-20,31,25,3,PEC Zwolle,Royal Dutch Football Association
+Group G,New Zealand,24,DF,Callan Elliot,FALSE,1999-07-07,26,11,0,Auckland FC,New Zealand Football
+Group G,New Zealand,25,MF,Lachlan Bayliss,FALSE,2002-07-24,23,4,0,Newcastle Jets,Football Australia
+Group G,New Zealand,26,DF,Tommy Smith,FALSE,1990-03-31,36,56,2,Braintree Town,The Football Association
+Group H,Cape Verde,1,GK,Vozinha,FALSE,1986-06-03,40,90,0,Chaves,Portuguese Football Federation
+Group H,Cape Verde,2,DF,Stopira,FALSE,1988-05-20,38,61,4,Torreense,Portuguese Football Federation
+Group H,Cape Verde,3,DF,Diney,FALSE,1995-01-17,31,32,2,Al Bataeh,United Arab Emirates Football Association
+Group H,Cape Verde,4,DF,Pico,FALSE,1992-06-17,33,45,0,Shamrock Rovers,Football Association of Ireland
+Group H,Cape Verde,5,DF,Logan Costa,FALSE,2001-04-01,25,28,0,Villarreal,Royal Spanish Football Federation
+Group H,Cape Verde,6,MF,Kevin Pina,FALSE,1997-01-27,29,31,3,Krasnodar,Russian Football Union
+Group H,Cape Verde,7,MF,Jovane Cabral,FALSE,1998-06-14,27,29,3,Estrela Amadora,Portuguese Football Federation
+Group H,Cape Verde,8,MF,João Paulo,FALSE,1998-05-26,28,41,1,FCSB,Romanian Football Federation
+Group H,Cape Verde,9,FW,Gilson Benchimol,FALSE,2001-12-29,24,21,6,Akron Tolyatti,Russian Football Union
+Group H,Cape Verde,10,MF,Jamiro Monteiro,FALSE,1993-11-23,32,55,5,PEC Zwolle,Royal Dutch Football Association
+Group H,Cape Verde,11,MF,Garry Rodrigues,FALSE,1990-11-27,35,61,10,Apollon Limassol,Cyprus Football Association
+Group H,Cape Verde,12,GK,Márcio Rosa,FALSE,1997-02-23,29,11,0,Montana,Bulgarian Football Union
+Group H,Cape Verde,13,DF,Sidny Lopes Cabral,FALSE,2002-09-18,23,11,3,Benfica,Portuguese Football Federation
+Group H,Cape Verde,14,MF,Deroy Duarte,FALSE,1999-07-04,26,33,0,Ludogorets Razgrad,Bulgarian Football Union
+Group H,Cape Verde,15,MF,Laros Duarte,FALSE,1997-02-28,29,20,1,Puskás Akadémia,Hungarian Football Federation
+Group H,Cape Verde,16,MF,Yannick Semedo,FALSE,1995-12-29,30,11,1,Farense,Portuguese Football Federation
+Group H,Cape Verde,17,MF,Willy Semedo,FALSE,1994-04-27,32,38,3,Omonia,Cyprus Football Association
+Group H,Cape Verde,18,MF,Telmo Arcanjo,FALSE,2001-06-21,24,16,1,Vitória de Guimarães,Portuguese Football Federation
+Group H,Cape Verde,19,FW,Dailon Livramento,FALSE,2001-05-04,25,22,7,Casa Pia,Portuguese Football Federation
+Group H,Cape Verde,20,FW,Ryan Mendes,TRUE,1990-01-08,36,98,22,Iğdır,Turkish Football Federation
+Group H,Cape Verde,21,MF,Nuno da Costa,FALSE,1991-02-10,35,9,2,İstanbul Başakşehir,Turkish Football Federation
+Group H,Cape Verde,22,DF,Steven Moreira,FALSE,1994-08-13,31,20,0,Columbus Crew,United States Soccer Federation
+Group H,Cape Verde,23,GK,CJ dos Santos,FALSE,2000-08-24,25,1,0,San Diego FC,United States Soccer Federation
+Group H,Cape Verde,24,DF,Wagner Pina,FALSE,2002-11-03,23,14,0,Trabzonspor,Turkish Football Federation
+Group H,Cape Verde,25,DF,Kelvin Pires,FALSE,2000-06-05,26,6,1,SJK,Football Association of Finland
+Group H,Cape Verde,26,MF,Hélio Varela,FALSE,2002-05-03,24,21,0,Maccabi Tel Aviv,Israel Football Association
+Group H,Saudi Arabia,1,GK,Nawaf Al-Aqidi,FALSE,2000-05-10,26,24,0,Al-Nassr,Saudi Arabian Football Federation
+Group H,Saudi Arabia,2,DF,Ali Majrashi,FALSE,1999-10-02,26,21,0,Al-Ahli,Saudi Arabian Football Federation
+Group H,Saudi Arabia,3,DF,Ali Lajami,FALSE,1996-04-24,30,24,1,Al-Hilal,Saudi Arabian Football Federation
+Group H,Saudi Arabia,4,DF,Abdulelah Al-Amri,FALSE,1997-01-15,29,44,1,Al-Nassr,Saudi Arabian Football Federation
+Group H,Saudi Arabia,5,DF,Hassan Al-Tambakti,FALSE,1999-02-09,27,54,1,Al-Hilal,Saudi Arabian Football Federation
+Group H,Saudi Arabia,6,MF,Nasser Al-Dawsari,FALSE,1998-12-19,27,47,1,Al-Hilal,Saudi Arabian Football Federation
+Group H,Saudi Arabia,7,MF,Musab Al-Juwayr,FALSE,2003-06-20,22,37,6,Al-Qadsiah,Saudi Arabian Football Federation
+Group H,Saudi Arabia,8,FW,Ayman Yahya,FALSE,2001-05-14,25,26,0,Al-Nassr,Saudi Arabian Football Federation
+Group H,Saudi Arabia,9,FW,Firas Al-Buraikan,FALSE,2000-05-14,26,72,16,Al-Ahli,Saudi Arabian Football Federation
+Group H,Saudi Arabia,10,FW,Salem Al-Dawsari,TRUE,1991-08-19,34,111,27,Al-Hilal,Saudi Arabian Football Federation
+Group H,Saudi Arabia,11,FW,Saleh Al-Shehri,FALSE,1993-11-01,32,59,17,Al-Ittihad,Saudi Arabian Football Federation
+Group H,Saudi Arabia,12,DF,Saud Abdulhamid,FALSE,1999-07-18,26,55,1,Lens,French Football Federation
+Group H,Saudi Arabia,13,DF,Nawaf Boushal,FALSE,1999-09-16,26,27,0,Al-Nassr,Saudi Arabian Football Federation
+Group H,Saudi Arabia,14,DF,Hassan Kadesh,FALSE,1992-09-26,33,21,2,Al-Ittihad,Saudi Arabian Football Federation
+Group H,Saudi Arabia,15,MF,Abdullah Al-Khaibari,FALSE,1996-08-16,29,42,0,Al-Nassr,Saudi Arabian Football Federation
+Group H,Saudi Arabia,16,MF,Ziyad Al-Johani,FALSE,2001-11-11,24,12,0,Al-Ahli,Saudi Arabian Football Federation
+Group H,Saudi Arabia,17,FW,Khalid Al-Ghannam,FALSE,2000-11-08,25,7,0,Al-Ettifaq,Saudi Arabian Football Federation
+Group H,Saudi Arabia,18,MF,Alaa Al-Hejji,FALSE,1995-12-03,30,3,0,Neom,Saudi Arabian Football Federation
+Group H,Saudi Arabia,19,FW,Abdullah Al-Hamdan,FALSE,1999-09-13,26,52,13,Al-Nassr,Saudi Arabian Football Federation
+Group H,Saudi Arabia,20,FW,Sultan Mandash,FALSE,1994-10-17,31,7,2,Al-Hilal,Saudi Arabian Football Federation
+Group H,Saudi Arabia,21,GK,Mohammed Al-Owais,FALSE,1991-10-10,34,65,0,Al-Ula,Saudi Arabian Football Federation
+Group H,Saudi Arabia,22,GK,Ahmed Al-Kassar,FALSE,1991-05-08,35,9,0,Al-Qadsiah,Saudi Arabian Football Federation
+Group H,Saudi Arabia,23,MF,Mohamed Kanno,FALSE,1994-09-22,31,79,8,Al-Hilal,Saudi Arabian Football Federation
+Group H,Saudi Arabia,24,DF,Moteb Al-Harbi,FALSE,2000-02-20,26,13,0,Al-Hilal,Saudi Arabian Football Federation
+Group H,Saudi Arabia,25,DF,Jehad Thakri,FALSE,2001-07-21,24,8,0,Al-Qadsiah,Saudi Arabian Football Federation
+Group H,Saudi Arabia,26,DF,Mohammed Abu Al-Shamat,FALSE,2002-08-11,23,8,0,Al-Qadsiah,Saudi Arabian Football Federation
+Group H,Spain,1,GK,David Raya,FALSE,1995-09-15,30,13,0,Arsenal,The Football Association
+Group H,Spain,2,DF,Marc Pubill,FALSE,2003-06-20,22,2,0,Atlético Madrid,Royal Spanish Football Federation
+Group H,Spain,3,DF,Álex Grimaldo,FALSE,1995-09-20,30,14,0,Bayer Leverkusen,German Football Association
+Group H,Spain,4,DF,Eric García,FALSE,2001-01-09,25,21,0,Barcelona,Royal Spanish Football Federation
+Group H,Spain,5,DF,Marcos Llorente,FALSE,1995-01-30,31,24,0,Atlético Madrid,Royal Spanish Football Federation
+Group H,Spain,6,MF,Mikel Merino,FALSE,1996-06-22,29,43,10,Arsenal,The Football Association
+Group H,Spain,7,FW,Ferran Torres,FALSE,2000-02-29,26,57,24,Barcelona,Royal Spanish Football Federation
+Group H,Spain,8,MF,Fabián Ruiz,FALSE,1996-04-03,30,42,6,Paris Saint-Germain,French Football Federation
+Group H,Spain,9,MF,Gavi,FALSE,2004-08-05,21,30,5,Barcelona,Royal Spanish Football Federation
+Group H,Spain,10,FW,Dani Olmo,FALSE,1998-05-07,28,50,12,Barcelona,Royal Spanish Football Federation
+Group H,Spain,11,FW,Yéremy Pino,FALSE,2002-10-20,23,23,4,Crystal Palace,The Football Association
+Group H,Spain,12,DF,Pedro Porro,FALSE,1999-09-13,26,18,0,Tottenham Hotspur,The Football Association
+Group H,Spain,13,GK,Joan Garcia,FALSE,2001-05-04,25,2,0,Barcelona,Royal Spanish Football Federation
+Group H,Spain,14,DF,Aymeric Laporte,FALSE,1994-05-27,32,46,2,Athletic Bilbao,Royal Spanish Football Federation
+Group H,Spain,15,MF,Álex Baena,FALSE,2001-07-20,24,17,2,Atlético Madrid,Royal Spanish Football Federation
+Group H,Spain,16,MF,Rodri,TRUE,1996-06-22,29,62,4,Manchester City,The Football Association
+Group H,Spain,17,FW,Nico Williams,FALSE,2002-07-12,23,30,6,Athletic Bilbao,Royal Spanish Football Federation
+Group H,Spain,18,MF,Martín Zubimendi,FALSE,1999-02-02,27,26,3,Arsenal,The Football Association
+Group H,Spain,19,FW,Lamine Yamal,FALSE,2007-07-13,18,25,6,Barcelona,Royal Spanish Football Federation
+Group H,Spain,20,MF,Pedri,FALSE,2002-11-25,23,41,6,Barcelona,Royal Spanish Football Federation
+Group H,Spain,21,FW,Mikel Oyarzabal,FALSE,1997-04-21,29,53,25,Real Sociedad,Royal Spanish Football Federation
+Group H,Spain,22,DF,Pau Cubarsí,FALSE,2007-01-22,19,12,0,Barcelona,Royal Spanish Football Federation
+Group H,Spain,23,GK,Unai Simón,FALSE,1997-06-11,29,58,0,Athletic Bilbao,Royal Spanish Football Federation
+Group H,Spain,24,DF,Marc Cucurella,FALSE,1998-07-22,27,24,1,Chelsea,The Football Association
+Group H,Spain,25,FW,Víctor Muñoz,FALSE,2003-07-13,22,2,1,Osasuna,Royal Spanish Football Federation
+Group H,Spain,26,FW,Borja Iglesias,FALSE,1993-01-17,33,8,0,Celta Vigo,Royal Spanish Football Federation
+Group H,Uruguay,1,GK,Sergio Rochet,FALSE,1993-03-23,33,35,0,Internacional,Brazilian Football Confederation
+Group H,Uruguay,2,DF,José María Giménez,TRUE,1995-01-20,31,99,8,Atlético Madrid,Royal Spanish Football Federation
+Group H,Uruguay,3,DF,Sebastián Cáceres,FALSE,1999-08-18,26,24,0,América,Mexican Football Federation
+Group H,Uruguay,4,DF,Ronald Araújo,FALSE,1999-03-07,27,27,1,Barcelona,Royal Spanish Football Federation
+Group H,Uruguay,5,MF,Manuel Ugarte,FALSE,2001-04-11,25,36,1,Manchester United,The Football Association
+Group H,Uruguay,6,MF,Rodrigo Bentancur,FALSE,1997-06-25,28,74,3,Tottenham Hotspur,The Football Association
+Group H,Uruguay,7,MF,Nicolás de la Cruz,FALSE,1997-06-01,29,34,5,Flamengo,Brazilian Football Confederation
+Group H,Uruguay,8,MF,Federico Valverde,FALSE,1998-07-22,27,73,9,Real Madrid,Royal Spanish Football Federation
+Group H,Uruguay,9,FW,Darwin Núñez,FALSE,1999-06-24,26,38,13,Al-Hilal,Saudi Arabian Football Federation
+Group H,Uruguay,10,MF,Giorgian de Arrascaeta,FALSE,1994-06-01,32,60,13,Flamengo,Brazilian Football Confederation
+Group H,Uruguay,11,FW,Facundo Pellistri,FALSE,2001-12-20,24,39,2,Panathinaikos,Hellenic Football Federation
+Group H,Uruguay,12,GK,Santiago Mele,FALSE,1997-09-06,28,8,0,Monterrey,Mexican Football Federation
+Group H,Uruguay,13,DF,Guillermo Varela,FALSE,1993-03-24,33,28,0,Flamengo,Brazilian Football Confederation
+Group H,Uruguay,14,MF,Agustín Canobbio,FALSE,1998-10-01,27,15,1,Fluminense,Brazilian Football Confederation
+Group H,Uruguay,15,MF,Emiliano Martínez,FALSE,1999-08-17,26,10,0,Palmeiras,Brazilian Football Confederation
+Group H,Uruguay,16,DF,Mathías Olivera,FALSE,1997-10-31,28,35,2,Napoli,Italian Football Federation
+Group H,Uruguay,17,DF,Matías Viña,FALSE,1997-11-09,28,43,1,River Plate,Argentine Football Association
+Group H,Uruguay,18,FW,Brian Rodríguez,FALSE,2000-05-20,26,32,4,América,Mexican Football Federation
+Group H,Uruguay,19,FW,Rodrigo Aguirre,FALSE,1994-10-01,31,10,3,Tigres UANL,Mexican Football Federation
+Group H,Uruguay,20,MF,Maximiliano Araújo,FALSE,2000-02-15,26,28,3,Sporting CP,Portuguese Football Federation
+Group H,Uruguay,21,FW,Federico Viñas,FALSE,1998-06-30,27,11,2,Oviedo,Royal Spanish Football Federation
+Group H,Uruguay,22,MF,Joaquín Piquerez,FALSE,1998-08-24,27,19,0,Palmeiras,Brazilian Football Confederation
+Group H,Uruguay,23,GK,Fernando Muslera,FALSE,1986-06-16,39,134,0,Estudiantes,Argentine Football Association
+Group H,Uruguay,24,DF,Santiago Bueno,FALSE,1998-11-09,27,8,0,Wolverhampton Wanderers,The Football Association
+Group H,Uruguay,25,MF,Juan Manuel Sanabria,FALSE,2000-03-29,26,5,1,Real Salt Lake,United States Soccer Federation
+Group H,Uruguay,26,MF,Rodrigo Zalazar,FALSE,1999-08-12,26,8,2,Braga,Portuguese Football Federation
+Group I,France,1,GK,Brice Samba,FALSE,1994-04-25,32,4,0,Rennes,French Football Federation
+Group I,France,2,DF,Malo Gusto,FALSE,2003-05-19,23,11,0,Chelsea,The Football Association
+Group I,France,3,DF,Lucas Digne,FALSE,1993-07-20,32,58,0,Aston Villa,The Football Association
+Group I,France,4,DF,Dayot Upamecano,FALSE,1998-10-27,27,38,2,Bayern Munich,German Football Association
+Group I,France,5,DF,Jules Koundé,FALSE,1998-11-12,27,48,0,Barcelona,Royal Spanish Football Federation
+Group I,France,6,MF,Manu Koné,FALSE,2001-05-17,25,14,0,Roma,Italian Football Federation
+Group I,France,7,FW,Ousmane Dembélé,FALSE,1997-05-15,29,59,7,Paris Saint-Germain,French Football Federation
+Group I,France,8,MF,Aurélien Tchouaméni,FALSE,2000-01-27,26,46,3,Real Madrid,Royal Spanish Football Federation
+Group I,France,9,FW,Marcus Thuram,FALSE,1997-08-06,28,34,3,Inter Milan,Italian Football Federation
+Group I,France,10,FW,Kylian Mbappé,TRUE,1998-12-20,27,98,56,Real Madrid,Royal Spanish Football Federation
+Group I,France,11,FW,Michael Olise,FALSE,2001-12-12,24,17,7,Bayern Munich,German Football Association
+Group I,France,12,FW,Bradley Barcola,FALSE,2002-09-02,23,20,3,Paris Saint-Germain,French Football Federation
+Group I,France,13,MF,N'Golo Kanté,FALSE,1991-03-29,35,69,2,Fenerbahçe,Turkish Football Federation
+Group I,France,14,MF,Adrien Rabiot,FALSE,1995-04-03,31,59,7,Milan,Italian Football Federation
+Group I,France,15,DF,Ibrahima Konaté,FALSE,1999-05-25,27,28,0,Liverpool,The Football Association
+Group I,France,16,GK,Mike Maignan,FALSE,1995-07-03,30,40,0,Milan,Italian Football Federation
+Group I,France,17,DF,William Saliba,FALSE,2001-03-24,25,32,0,Arsenal,The Football Association
+Group I,France,18,MF,Warren Zaïre-Emery,FALSE,2006-03-08,20,11,1,Paris Saint-Germain,French Football Federation
+Group I,France,19,DF,Théo Hernandez,FALSE,1997-10-06,28,44,2,Al-Hilal,Saudi Arabian Football Federation
+Group I,France,20,FW,Désiré Doué,FALSE,2005-06-03,21,7,2,Paris Saint-Germain,French Football Federation
+Group I,France,21,DF,Lucas Hernandez,FALSE,1996-02-14,30,42,0,Paris Saint-Germain,French Football Federation
+Group I,France,22,FW,Jean-Philippe Mateta,FALSE,1997-06-28,28,4,2,Crystal Palace,The Football Association
+Group I,France,23,GK,Robin Risser,FALSE,2004-12-02,21,0,0,Lens,French Football Federation
+Group I,France,24,MF,Rayan Cherki,FALSE,2003-08-17,22,7,2,Manchester City,The Football Association
+Group I,France,25,MF,Maghnes Akliouche,FALSE,2002-02-25,24,9,1,Monaco,French Football Federation
+Group I,France,26,DF,Maxence Lacroix,FALSE,2000-04-06,26,4,0,Crystal Palace,The Football Association
+Group I,Iraq,1,GK,Fahad Talib,FALSE,1994-10-21,31,21,0,Al-Talaba,Iraq Football Association
+Group I,Iraq,2,DF,Rebin Sulaka,FALSE,1992-04-12,34,56,1,Port,Football Association of Thailand
+Group I,Iraq,3,DF,Hussein Ali,FALSE,2002-03-01,24,27,1,Pogoń Szczecin,Polish Football Association
+Group I,Iraq,4,DF,Zaid Tahseen,FALSE,2001-01-29,25,28,1,Pakhtakor,Uzbekistan Football Association
+Group I,Iraq,5,DF,Akam Hashim,FALSE,1998-08-16,27,14,1,Al-Zawraa,Iraq Football Association
+Group I,Iraq,6,DF,Munaf Younis,FALSE,1996-11-16,29,34,1,Al-Shorta,Iraq Football Association
+Group I,Iraq,7,MF,Youssef Amyn,FALSE,2003-08-21,22,27,2,AEK Larnaca,Cyprus Football Association
+Group I,Iraq,8,MF,Ibrahim Bayesh,FALSE,2000-05-01,26,76,8,Al Dhafra,United Arab Emirates Football Association
+Group I,Iraq,9,FW,Ali Al-Hamadi,FALSE,2002-03-01,24,20,5,Luton Town,The Football Association
+Group I,Iraq,10,FW,Mohanad Ali,FALSE,2000-06-20,25,72,27,Dibba,United Arab Emirates Football Association
+Group I,Iraq,11,FW,Ahmed Qasem,FALSE,2003-07-12,22,3,0,Nashville SC,United States Soccer Federation
+Group I,Iraq,12,GK,Jalal Hassan,TRUE,1991-05-18,35,102,0,Al-Zawraa,Iraq Football Association
+Group I,Iraq,13,FW,Ali Yousif,FALSE,1996-01-19,30,7,1,Al-Talaba,Iraq Football Association
+Group I,Iraq,14,MF,Zidane Iqbal,FALSE,2003-04-27,23,25,2,Utrecht,Royal Dutch Football Association
+Group I,Iraq,15,DF,Ahmed Maknzi,FALSE,2001-09-24,24,7,0,Al-Karma,Iraq Football Association
+Group I,Iraq,16,MF,Amir Al-Ammari,FALSE,1997-07-27,28,51,3,Cracovia,Polish Football Association
+Group I,Iraq,17,FW,Ali Jasim,FALSE,2004-01-20,22,36,2,Al-Najma,Saudi Arabian Football Federation
+Group I,Iraq,18,FW,Aymen Hussein,FALSE,1996-03-22,30,95,33,Al-Karma,Iraq Football Association
+Group I,Iraq,19,MF,Kevin Yakob,FALSE,2000-10-10,25,9,0,AGF,Danish Football Association
+Group I,Iraq,20,MF,Aimar Sher,FALSE,2002-12-20,23,7,0,Sarpsborg 08,Norwegian Football Federation
+Group I,Iraq,21,FW,Marko Farji,FALSE,2004-03-16,22,12,0,Venezia,Italian Football Federation
+Group I,Iraq,22,GK,Ahmed Basil,FALSE,1996-08-19,29,16,0,Al-Shorta,Iraq Football Association
+Group I,Iraq,23,DF,Merchas Doski,FALSE,1999-12-07,26,31,1,Viktoria Plzeň,Football Association of the Czech Republic
+Group I,Iraq,24,MF,Zaid Ismail,FALSE,2002-01-03,24,6,0,Al-Talaba,Iraq Football Association
+Group I,Iraq,25,DF,Mustafa Saadoon,FALSE,2001-05-25,25,17,0,Al-Shorta,Iraq Football Association
+Group I,Iraq,26,DF,Frans Putros,FALSE,1993-07-14,32,28,0,Persib,Football Association of Indonesia
+Group I,Norway,1,GK,Ørjan Nyland,FALSE,1990-09-10,35,71,0,Sevilla,Royal Spanish Football Federation
+Group I,Norway,2,MF,Morten Thorsby,FALSE,1996-05-05,30,31,0,Cremonese,Italian Football Federation
+Group I,Norway,3,DF,Kristoffer Ajer,FALSE,1998-04-17,28,52,2,Brentford,The Football Association
+Group I,Norway,4,DF,Leo Østigård,FALSE,1999-11-28,26,38,1,Genoa,Italian Football Federation
+Group I,Norway,5,DF,David Møller Wolfe,FALSE,2002-04-23,24,22,1,Wolverhampton Wanderers,The Football Association
+Group I,Norway,6,MF,Patrick Berg,FALSE,1997-11-24,28,43,0,Bodø/Glimt,Norwegian Football Federation
+Group I,Norway,7,FW,Alexander Sørloth,FALSE,1995-12-05,30,72,26,Atlético Madrid,Royal Spanish Football Federation
+Group I,Norway,8,MF,Sander Berge,FALSE,1998-02-14,28,66,1,Fulham,The Football Association
+Group I,Norway,9,FW,Erling Haaland,FALSE,2000-07-21,25,50,55,Manchester City,The Football Association
+Group I,Norway,10,MF,Martin Ødegaard,TRUE,1998-12-17,27,68,5,Arsenal,The Football Association
+Group I,Norway,11,FW,Jørgen Strand Larsen,FALSE,2000-02-06,26,28,6,Crystal Palace,The Football Association
+Group I,Norway,12,GK,Sander Tangvik,FALSE,2002-11-29,23,0,0,Hamburger SV,German Football Association
+Group I,Norway,13,GK,Egil Selvik,FALSE,1997-07-30,28,7,0,Watford,The Football Association
+Group I,Norway,14,MF,Fredrik Aursnes,FALSE,1995-12-10,30,22,1,Benfica,Portuguese Football Federation
+Group I,Norway,15,DF,Fredrik André Bjørkan,FALSE,1998-08-21,27,21,1,Bodø/Glimt,Norwegian Football Federation
+Group I,Norway,16,DF,Marcus Holmgren Pedersen,FALSE,2000-07-16,25,32,0,Torino,Italian Football Federation
+Group I,Norway,17,DF,Torbjørn Heggem,FALSE,1999-01-12,27,15,0,Bologna,Italian Football Federation
+Group I,Norway,18,MF,Kristian Thorstvedt,FALSE,1999-03-13,27,37,4,Sassuolo,Italian Football Federation
+Group I,Norway,19,MF,Thelo Aasgaard,FALSE,2002-05-02,24,8,5,Rangers,Scottish Football Association
+Group I,Norway,20,MF,Antonio Nusa,FALSE,2005-04-17,21,24,8,RB Leipzig,German Football Association
+Group I,Norway,21,MF,Andreas Schjelderup,FALSE,2004-06-01,22,12,1,Benfica,Portuguese Football Federation
+Group I,Norway,22,MF,Oscar Bobb,FALSE,2003-07-12,22,20,2,Fulham,The Football Association
+Group I,Norway,23,MF,Jens Petter Hauge,FALSE,1999-10-12,26,15,1,Bodø/Glimt,Norwegian Football Federation
+Group I,Norway,24,DF,Sondre Langås,FALSE,2001-02-02,25,3,0,Derby County,The Football Association
+Group I,Norway,25,DF,Henrik Falchener,FALSE,2003-05-08,23,1,0,Viking,Norwegian Football Federation
+Group I,Norway,26,DF,Julian Ryerson,FALSE,1997-11-17,28,43,1,Borussia Dortmund,German Football Association
+Group I,Senegal,1,GK,Yehvann Diouf,FALSE,1999-11-16,26,2,0,Nice,French Football Federation
+Group I,Senegal,2,DF,Mamadou Sarr,FALSE,2005-08-29,20,8,0,Chelsea,The Football Association
+Group I,Senegal,3,DF,Kalidou Koulibaly,TRUE,1991-06-20,34,103,2,Al-Hilal,Saudi Arabian Football Federation
+Group I,Senegal,4,DF,Abdoulaye Seck,FALSE,1992-06-04,34,22,4,Maccabi Haifa,Israel Football Association
+Group I,Senegal,5,MF,Idrissa Gueye,FALSE,1989-09-26,36,131,7,Everton,The Football Association
+Group I,Senegal,6,MF,Pathé Ciss,FALSE,1994-03-16,32,30,0,Rayo Vallecano,Royal Spanish Football Federation
+Group I,Senegal,7,FW,Assane Diao,FALSE,2005-09-07,20,5,0,Como,Italian Football Federation
+Group I,Senegal,8,MF,Lamine Camara,FALSE,2004-01-01,22,33,7,Monaco,French Football Federation
+Group I,Senegal,9,FW,Bamba Dieng,FALSE,2000-03-23,26,23,2,Lorient,French Football Federation
+Group I,Senegal,10,FW,Sadio Mané,FALSE,1992-04-10,34,128,55,Al-Nassr,Saudi Arabian Football Federation
+Group I,Senegal,11,FW,Nicolas Jackson,FALSE,2001-06-20,24,33,8,Bayern Munich,German Football Association
+Group I,Senegal,12,FW,Cherif Ndiaye,FALSE,1996-01-23,30,19,4,Samsunspor,Turkish Football Federation
+Group I,Senegal,13,FW,Iliman Ndiaye,FALSE,2000-03-06,26,40,4,Everton,The Football Association
+Group I,Senegal,14,DF,Ismail Jakobs,FALSE,1999-08-17,26,30,0,Galatasaray,Turkish Football Federation
+Group I,Senegal,15,DF,Krépin Diatta,FALSE,1999-02-25,27,61,2,Monaco,French Football Federation
+Group I,Senegal,16,GK,Édouard Mendy,FALSE,1992-03-01,34,57,0,Al-Ahli,Saudi Arabian Football Federation
+Group I,Senegal,17,MF,Pape Matar Sarr,FALSE,2002-09-14,23,40,4,Tottenham Hotspur,The Football Association
+Group I,Senegal,18,FW,Ismaïla Sarr,FALSE,1998-02-25,28,83,19,Crystal Palace,The Football Association
+Group I,Senegal,19,DF,Moussa Niakhaté,FALSE,1996-03-08,30,31,0,Lyon,French Football Federation
+Group I,Senegal,20,FW,Ibrahim Mbaye,FALSE,2008-01-24,18,11,3,Paris Saint-Germain,French Football Federation
+Group I,Senegal,21,MF,Habib Diarra,FALSE,2004-01-03,22,21,4,Sunderland,The Football Association
+Group I,Senegal,22,MF,Bara Sapoko Ndiaye,FALSE,2007-12-31,18,1,0,Bayern Munich,German Football Association
+Group I,Senegal,23,GK,Mory Diaw,FALSE,1993-06-22,32,5,0,Le Havre,French Football Federation
+Group I,Senegal,24,DF,Antoine Mendy,FALSE,2004-05-27,22,7,0,Nice,French Football Federation
+Group I,Senegal,25,DF,El Hadji Malick Diouf,FALSE,2004-12-29,21,20,1,West Ham United,The Football Association
+Group I,Senegal,26,MF,Pape Gueye,FALSE,1999-01-24,27,41,5,Villarreal,Royal Spanish Football Federation
+Group J,Algeria,1,GK,Melvin Mastil,FALSE,2000-02-19,26,3,0,Stade Nyonnais,Swiss Football Association
+Group J,Algeria,2,DF,Aïssa Mandi,FALSE,1991-10-22,34,120,9,Lille,French Football Federation
+Group J,Algeria,3,DF,Achref Abada,FALSE,1999-06-15,26,9,1,USM Alger,Algerian Football Federation
+Group J,Algeria,4,DF,Mohamed Amine Tougai,FALSE,2000-01-22,26,31,2,Espérance de Tunis,Tunisian Football Federation
+Group J,Algeria,5,DF,Zineddine Belaïd,FALSE,1999-03-20,27,13,1,JS Kabylie,Algerian Football Federation
+Group J,Algeria,6,MF,Ramiz Zerrouki,FALSE,1998-05-26,28,54,3,Twente,Royal Dutch Football Association
+Group J,Algeria,7,FW,Riyad Mahrez,TRUE,1991-02-21,35,117,38,Al-Ahli,Saudi Arabian Football Federation
+Group J,Algeria,8,MF,Houssem Aouar,FALSE,1998-06-30,27,23,6,Al-Ittihad,Saudi Arabian Football Federation
+Group J,Algeria,9,FW,Amine Gouiri,FALSE,2000-02-16,26,24,12,Marseille,French Football Federation
+Group J,Algeria,10,MF,Farès Chaïbi,FALSE,2002-11-28,23,32,3,Eintracht Frankfurt,German Football Association
+Group J,Algeria,11,FW,Anis Hadj Moussa,FALSE,2002-02-11,24,16,3,Feyenoord,Royal Dutch Football Association
+Group J,Algeria,12,FW,Nadhir Benbouali,FALSE,2000-04-17,26,5,1,Győri ETO,Hungarian Football Federation
+Group J,Algeria,13,DF,Jaouen Hadjam,FALSE,2003-03-26,23,19,3,Young Boys,Swiss Football Association
+Group J,Algeria,14,MF,Hicham Boudaoui,FALSE,1999-09-23,26,35,0,Nice,French Football Federation
+Group J,Algeria,15,DF,Rayan Aït-Nouri,FALSE,2001-06-06,25,31,0,Manchester City,The Football Association
+Group J,Algeria,16,GK,Oussama Benbot,FALSE,1994-10-11,31,4,0,USM Alger,Algerian Football Federation
+Group J,Algeria,17,DF,Rafik Belghali,FALSE,2002-06-07,24,14,1,Hellas Verona,Italian Football Federation
+Group J,Algeria,18,FW,Mohamed Amoura,FALSE,2000-05-09,26,48,19,VfL Wolfsburg,German Football Association
+Group J,Algeria,19,MF,Nabil Bentaleb,FALSE,1994-11-24,31,62,6,Lille,French Football Federation
+Group J,Algeria,20,FW,Adil Boulbina,FALSE,2003-05-02,23,11,4,Al-Duhail,Qatar Football Association
+Group J,Algeria,21,DF,Ramy Bensebaini,FALSE,1995-04-16,31,82,9,Borussia Dortmund,German Football Association
+Group J,Algeria,22,MF,Ibrahim Maza,FALSE,2005-11-24,20,18,2,Bayer Leverkusen,German Football Association
+Group J,Algeria,23,GK,Luca Zidane,FALSE,1998-05-13,28,7,0,Granada,Royal Spanish Football Federation
+Group J,Algeria,24,MF,Yacine Titraoui,FALSE,2003-07-26,22,5,0,Charleroi,Royal Belgian Football Association
+Group J,Algeria,25,FW,Farès Ghedjemis,FALSE,2002-09-06,23,1,1,Frosinone,Italian Football Federation
+Group J,Algeria,26,DF,Samir Chergui,FALSE,1999-02-06,27,6,0,Paris FC,French Football Federation
+Group J,Argentina,1,GK,Juan Musso,FALSE,1994-05-06,32,4,0,Atlético Madrid,Royal Spanish Football Federation
+Group J,Argentina,2,DF,Marcos Senesi,FALSE,1997-05-10,29,3,0,Bournemouth,The Football Association
+Group J,Argentina,3,DF,Nicolás Tagliafico,FALSE,1992-08-31,33,76,1,Lyon,French Football Federation
+Group J,Argentina,4,DF,Gonzalo Montiel,FALSE,1997-01-01,29,39,2,River Plate,Argentine Football Association
+Group J,Argentina,5,MF,Leandro Paredes,FALSE,1994-06-29,31,77,5,Boca Juniors,Argentine Football Association
+Group J,Argentina,6,DF,Lisandro Martínez,FALSE,1998-01-18,28,28,1,Manchester United,The Football Association
+Group J,Argentina,7,MF,Rodrigo De Paul,FALSE,1994-05-24,32,87,2,Inter Miami CF,United States Soccer Federation
+Group J,Argentina,8,MF,Valentín Barco,FALSE,2004-07-23,21,4,2,Strasbourg,French Football Federation
+Group J,Argentina,9,FW,Julián Alvarez,FALSE,2000-01-31,26,51,14,Atlético Madrid,Royal Spanish Football Federation
+Group J,Argentina,10,FW,Lionel Messi,TRUE,1987-06-24,38,199,117,Inter Miami CF,United States Soccer Federation
+Group J,Argentina,11,MF,Giovani Lo Celso,FALSE,1996-04-09,30,67,4,Real Betis,Royal Spanish Football Federation
+Group J,Argentina,12,GK,Gerónimo Rulli,FALSE,1992-05-20,34,8,0,Marseille,French Football Federation
+Group J,Argentina,13,DF,Cristian Romero,FALSE,1998-04-27,28,51,3,Tottenham Hotspur,The Football Association
+Group J,Argentina,14,MF,Exequiel Palacios,FALSE,1998-10-05,27,40,0,Bayer Leverkusen,German Football Association
+Group J,Argentina,15,MF,Nicolás González,FALSE,1998-04-06,28,51,6,Atlético Madrid,Royal Spanish Football Federation
+Group J,Argentina,16,FW,Thiago Almada,FALSE,2001-04-26,25,16,5,Atlético Madrid,Royal Spanish Football Federation
+Group J,Argentina,17,FW,Giuliano Simeone,FALSE,2002-12-18,23,13,2,Atlético Madrid,Royal Spanish Football Federation
+Group J,Argentina,18,FW,Nico Paz,FALSE,2004-09-08,21,9,1,Como,Italian Football Federation
+Group J,Argentina,19,DF,Nicolás Otamendi,FALSE,1988-02-12,38,132,8,Benfica,Portuguese Football Federation
+Group J,Argentina,20,MF,Alexis Mac Allister,FALSE,1998-12-24,27,46,6,Liverpool,The Football Association
+Group J,Argentina,21,FW,José Manuel López,FALSE,2000-12-06,25,5,0,Palmeiras,Brazilian Football Confederation
+Group J,Argentina,22,FW,Lautaro Martínez,FALSE,1997-08-22,28,77,37,Inter Milan,Italian Football Federation
+Group J,Argentina,23,GK,Emiliano Martínez,FALSE,1992-09-02,33,59,0,Aston Villa,The Football Association
+Group J,Argentina,24,MF,Enzo Fernández,FALSE,2001-01-17,25,42,6,Chelsea,The Football Association
+Group J,Argentina,25,DF,Facundo Medina,FALSE,1999-05-28,27,9,0,Marseille,French Football Federation
+Group J,Argentina,26,DF,Nahuel Molina,FALSE,1998-04-06,28,58,1,Atlético Madrid,Royal Spanish Football Federation
+Group J,Austria,1,GK,Alexander Schlager,FALSE,1996-02-01,30,26,0,Red Bull Salzburg,Austrian Football Association
+Group J,Austria,2,DF,David Affengruber,FALSE,2001-03-19,25,1,0,Elche,Royal Spanish Football Federation
+Group J,Austria,3,DF,Kevin Danso,FALSE,1998-09-19,27,32,0,Tottenham Hotspur,The Football Association
+Group J,Austria,4,MF,Xaver Schlager,FALSE,1997-09-28,28,51,4,RB Leipzig,German Football Association
+Group J,Austria,5,DF,Stefan Posch,FALSE,1997-05-14,29,52,5,Mainz 05,German Football Association
+Group J,Austria,6,MF,Nicolas Seiwald,FALSE,2001-05-04,25,47,1,RB Leipzig,German Football Association
+Group J,Austria,7,FW,Marko Arnautović,FALSE,1989-04-19,37,133,47,Red Star Belgrade,Football Association of Serbia
+Group J,Austria,8,DF,David Alaba,TRUE,1992-06-24,33,113,15,Real Madrid,Royal Spanish Football Federation
+Group J,Austria,9,MF,Marcel Sabitzer,FALSE,1994-03-17,32,98,26,Borussia Dortmund,German Football Association
+Group J,Austria,10,MF,Florian Grillitsch,FALSE,1995-08-07,30,58,1,Braga,Portuguese Football Federation
+Group J,Austria,11,FW,Michael Gregoritsch,FALSE,1994-04-18,32,75,24,FC Augsburg,German Football Association
+Group J,Austria,12,GK,Florian Wiegele,FALSE,2001-03-21,25,1,0,Viktoria Plzeň,Football Association of the Czech Republic
+Group J,Austria,13,GK,Patrick Pentz,FALSE,1997-01-02,29,18,0,Brøndby,Danish Football Association
+Group J,Austria,14,FW,Saša Kalajdžić,FALSE,1997-07-07,28,22,4,LASK,Austrian Football Association
+Group J,Austria,15,DF,Philipp Lienhart,FALSE,1996-07-11,29,41,3,SC Freiburg,German Football Association
+Group J,Austria,16,DF,Phillipp Mwene,FALSE,1994-01-29,32,30,0,Mainz 05,German Football Association
+Group J,Austria,17,MF,Carney Chukwuemeka,FALSE,2003-10-20,22,3,1,Borussia Dortmund,German Football Association
+Group J,Austria,18,MF,Romano Schmid,FALSE,2000-01-27,26,34,3,Werder Bremen,German Football Association
+Group J,Austria,19,MF,Dejan Ljubičić,FALSE,1997-10-08,28,9,1,Schalke 04,German Football Association
+Group J,Austria,20,MF,Konrad Laimer,FALSE,1997-05-27,29,57,7,Bayern Munich,German Football Association
+Group J,Austria,21,FW,Patrick Wimmer,FALSE,2001-05-30,25,30,1,VfL Wolfsburg,German Football Association
+Group J,Austria,22,MF,Alexander Prass,FALSE,2001-05-26,25,19,0,TSG Hoffenheim,German Football Association
+Group J,Austria,23,DF,Marco Friedl,FALSE,1998-03-16,28,11,0,Werder Bremen,German Football Association
+Group J,Austria,24,MF,Paul Wanner,FALSE,2005-12-23,20,3,0,PSV Eindhoven,Royal Dutch Football Association
+Group J,Austria,25,DF,Michael Svoboda,FALSE,1998-10-15,27,4,0,Venezia,Italian Football Federation
+Group J,Austria,26,MF,Alessandro Schöpf,FALSE,1994-02-07,32,35,6,Wolfsberger AC,Austrian Football Association
+Group J,Jordan,1,GK,Yazeed Abulaila,FALSE,1993-01-08,33,76,0,Al-Hussein,Jordan Football Association
+Group J,Jordan,2,DF,Mohammad Abu Hashish,FALSE,1995-05-09,31,56,1,Al-Karma,Iraq Football Association
+Group J,Jordan,3,DF,Abdallah Nasib,FALSE,1994-02-25,32,65,3,Al-Zawraa,Iraq Football Association
+Group J,Jordan,4,DF,Husam Abu Dahab,FALSE,2000-05-13,26,18,0,Al-Faisaly,Jordan Football Association
+Group J,Jordan,5,DF,Yazan Al-Arab,FALSE,1996-01-31,30,80,3,FC Seoul,Korea Football Association
+Group J,Jordan,6,MF,Amer Jamous,FALSE,2002-07-03,23,19,1,Al-Zawraa,Iraq Football Association
+Group J,Jordan,7,FW,Mohammad Abu Zrayq,FALSE,1997-12-30,28,41,5,Raja Casablanca,Royal Moroccan Football Federation
+Group J,Jordan,8,MF,Noor Al-Rawabdeh,FALSE,1997-02-24,29,68,3,Selangor,Football Association of Malaysia
+Group J,Jordan,9,FW,Ali Olwan,FALSE,2000-03-26,26,66,29,Al-Sailiya,Qatar Football Association
+Group J,Jordan,10,FW,Musa Al-Taamari,FALSE,1997-06-10,29,92,24,Rennes,French Football Federation
+Group J,Jordan,11,FW,Odeh Al-Fakhouri,FALSE,2005-11-22,20,10,1,Pyramids,Egyptian Football Association
+Group J,Jordan,12,GK,Nour Bani Attiah,FALSE,1993-01-25,33,5,0,Al-Faisaly,Jordan Football Association
+Group J,Jordan,13,FW,Mahmoud Al-Mardi,FALSE,1993-10-06,32,89,9,Al-Hussein,Jordan Football Association
+Group J,Jordan,14,MF,Rajaei Ayed,FALSE,1993-07-25,32,72,0,Al-Hussein,Jordan Football Association
+Group J,Jordan,15,MF,Ibrahim Sadeh,FALSE,2000-04-27,26,57,3,Al-Karma,Iraq Football Association
+Group J,Jordan,16,DF,Mo Abualnadi,FALSE,2001-02-08,25,18,0,Selangor,Football Association of Malaysia
+Group J,Jordan,17,DF,Salim Obaid,FALSE,1992-01-17,34,11,0,Al-Hussein,Jordan Football Association
+Group J,Jordan,18,MF,Mohammad Taha,FALSE,2005-07-13,20,2,0,Al-Hussein,Jordan Football Association
+Group J,Jordan,19,DF,Saed Al-Rosan,FALSE,1997-02-01,29,21,2,Al-Hussein,Jordan Football Association
+Group J,Jordan,20,MF,Mohannad Abu Taha,FALSE,2003-02-02,23,29,1,Al-Quwa Al-Jawiya,Iraq Football Association
+Group J,Jordan,21,MF,Nizar Al-Rashdan,FALSE,1999-03-23,27,47,4,Qatar SC,Qatar Football Association
+Group J,Jordan,22,GK,Abdallah Al-Fakhouri,FALSE,2000-01-22,26,11,0,Al-Wehdat,Jordan Football Association
+Group J,Jordan,23,DF,Ihsan Haddad,TRUE,1994-02-05,32,92,2,Al-Hussein,Jordan Football Association
+Group J,Jordan,24,FW,Ali Azaizeh,FALSE,2004-04-13,22,4,0,Al-Shabab,Saudi Arabian Football Federation
+Group J,Jordan,25,MF,Mohammad Al-Dawoud,FALSE,1992-04-12,34,13,1,Al-Wehdat,Jordan Football Association
+Group J,Jordan,26,DF,Anas Badawi,FALSE,1997-09-13,28,1,0,Al-Faisaly,Jordan Football Association
+Group K,Colombia,1,GK,David Ospina,FALSE,1988-08-31,37,130,0,Atlético Nacional,Colombian Football Federation
+Group K,Colombia,2,DF,Daniel Muñoz,FALSE,1996-05-26,30,46,3,Crystal Palace,The Football Association
+Group K,Colombia,3,DF,Jhon Lucumí,FALSE,1998-06-26,27,37,1,Bologna,Italian Football Federation
+Group K,Colombia,4,DF,Santiago Arias,FALSE,1992-01-13,34,68,0,Independiente,Argentine Football Association
+Group K,Colombia,5,MF,Kevin Castaño,FALSE,2000-09-29,25,25,0,River Plate,Argentine Football Association
+Group K,Colombia,6,MF,Richard Ríos,FALSE,2000-06-02,26,32,2,Benfica,Portuguese Football Federation
+Group K,Colombia,7,FW,Luis Díaz,FALSE,1997-01-13,29,74,22,Bayern Munich,German Football Association
+Group K,Colombia,8,MF,Jorge Carrascal,FALSE,1998-05-25,28,24,2,Flamengo,Brazilian Football Confederation
+Group K,Colombia,9,FW,Jhon Córdoba,FALSE,1993-05-11,33,21,6,Krasnodar,Russian Football Union
+Group K,Colombia,10,MF,James Rodríguez,TRUE,1991-07-12,34,126,31,Minnesota United FC,United States Soccer Federation
+Group K,Colombia,11,MF,Jhon Arias,FALSE,1997-09-21,28,38,6,Palmeiras,Brazilian Football Confederation
+Group K,Colombia,12,GK,Camilo Vargas,FALSE,1989-03-09,37,42,0,Atlas,Mexican Football Federation
+Group K,Colombia,13,DF,Yerry Mina,FALSE,1994-09-23,31,54,8,Cagliari,Italian Football Federation
+Group K,Colombia,14,DF,Gustavo Puerta,FALSE,2003-07-23,22,6,1,Racing Santander,Royal Spanish Football Federation
+Group K,Colombia,15,MF,Juan Portilla,FALSE,1998-09-12,27,10,0,Athletico Paranaense,Brazilian Football Confederation
+Group K,Colombia,16,MF,Jefferson Lerma,FALSE,1994-10-25,31,65,5,Crystal Palace,The Football Association
+Group K,Colombia,17,DF,Johan Mojica,FALSE,1992-08-21,33,45,1,Mallorca,Royal Spanish Football Federation
+Group K,Colombia,18,DF,Willer Ditta,FALSE,1998-01-23,28,5,0,Cruz Azul,Mexican Football Federation
+Group K,Colombia,19,FW,Cucho Hernández,FALSE,1999-04-20,27,9,2,Real Betis,Royal Spanish Football Federation
+Group K,Colombia,20,MF,Juan Fernando Quintero,FALSE,1993-01-18,33,49,6,River Plate,Argentine Football Association
+Group K,Colombia,21,FW,Jaminton Campaz,FALSE,2000-05-24,26,10,1,Rosario Central,Argentine Football Association
+Group K,Colombia,22,DF,Deiver Machado,FALSE,1993-09-02,32,15,0,Nantes,French Football Federation
+Group K,Colombia,23,DF,Davinson Sánchez,FALSE,1996-06-12,29,79,4,Galatasaray,Turkish Football Federation
+Group K,Colombia,24,GK,Álvaro Montero,FALSE,1995-03-29,31,12,0,Vélez Sarsfield,Argentine Football Association
+Group K,Colombia,25,FW,Luis Suárez,FALSE,1997-12-02,28,12,5,Sporting CP,Portuguese Football Federation
+Group K,Colombia,26,FW,Andrés Gómez,FALSE,2002-09-12,23,8,2,Vasco da Gama,Brazilian Football Confederation
+Group K,DR Congo,1,GK,Lionel Mpasi,FALSE,1994-08-01,31,29,0,Le Havre,French Football Federation
+Group K,DR Congo,2,DF,Aaron Wan-Bissaka,FALSE,1997-11-26,28,12,0,West Ham United,The Football Association
+Group K,DR Congo,3,DF,Steve Kapuadi,FALSE,1998-04-30,28,4,0,Widzew Łódź,Polish Football Association
+Group K,DR Congo,4,DF,Axel Tuanzebe,FALSE,1997-11-14,28,14,1,Burnley,The Football Association
+Group K,DR Congo,5,DF,Dylan Batubinsika,FALSE,1996-02-15,30,14,1,AEL,Hellenic Football Federation
+Group K,DR Congo,6,MF,Ngal'ayel Mukau,FALSE,2004-11-03,21,14,0,Lille,French Football Federation
+Group K,DR Congo,7,MF,Nathanaël Mbuku,FALSE,2002-03-16,24,19,2,Montpellier,French Football Federation
+Group K,DR Congo,8,MF,Samuel Moutoussamy,FALSE,1996-08-12,29,58,0,Atromitos,Hellenic Football Federation
+Group K,DR Congo,9,FW,Brian Cipenga,FALSE,1998-03-11,28,8,0,Castellón,Royal Spanish Football Federation
+Group K,DR Congo,10,MF,Théo Bongonda,FALSE,1995-11-20,30,38,7,Spartak Moscow,Russian Football Union
+Group K,DR Congo,11,FW,Gaël Kakuta,FALSE,1991-06-21,34,31,5,AEL,Hellenic Football Federation
+Group K,DR Congo,12,DF,Joris Kayembe,FALSE,1994-08-08,31,26,1,Genk,Royal Belgian Football Association
+Group K,DR Congo,13,FW,Meschak Elia,FALSE,1997-08-06,28,69,12,Alanyaspor,Turkish Football Federation
+Group K,DR Congo,14,MF,Noah Sadiki,FALSE,2004-12-17,21,20,0,Sunderland,The Football Association
+Group K,DR Congo,15,MF,Aaron Tshibola,FALSE,1995-01-02,31,17,1,Kilmarnock,Scottish Football Association
+Group K,DR Congo,16,GK,Timothy Fayulu,FALSE,1999-07-24,26,3,0,Noah,Football Federation of Armenia
+Group K,DR Congo,17,FW,Cédric Bakambu,FALSE,1991-04-11,35,70,21,Real Betis,Royal Spanish Football Federation
+Group K,DR Congo,18,MF,Charles Pickel,FALSE,1997-05-15,29,34,1,Espanyol,Royal Spanish Football Federation
+Group K,DR Congo,19,FW,Fiston Mayele,FALSE,1994-06-24,31,37,6,Pyramids,Egyptian Football Association
+Group K,DR Congo,20,FW,Yoane Wissa,FALSE,1996-09-03,29,38,9,Newcastle United,The Football Association
+Group K,DR Congo,21,GK,Matthieu Epolo,FALSE,2005-01-15,21,1,0,Standard Liège,Royal Belgian Football Association
+Group K,DR Congo,22,DF,Chancel Mbemba,TRUE,1994-08-08,31,109,7,Lille,French Football Federation
+Group K,DR Congo,23,FW,Simon Banza,FALSE,1996-08-13,29,15,2,Al Jazira,United Arab Emirates Football Association
+Group K,DR Congo,24,DF,Gédéon Kalulu,FALSE,1997-08-29,28,28,0,Aris Limassol,Cyprus Football Association
+Group K,DR Congo,25,MF,Edo Kayembe,FALSE,1998-06-03,28,43,2,Watford,The Football Association
+Group K,DR Congo,26,DF,Arthur Masuaku,FALSE,1993-11-07,32,45,4,Lens,French Football Federation
+Group K,Portugal,1,GK,Diogo Costa,FALSE,1999-09-19,26,43,0,Porto,Portuguese Football Federation
+Group K,Portugal,2,DF,Nélson Semedo,FALSE,1993-11-16,32,50,0,Fenerbahçe,Turkish Football Federation
+Group K,Portugal,3,DF,Rúben Dias,FALSE,1997-05-14,29,76,3,Manchester City,The Football Association
+Group K,Portugal,4,DF,Tomás Araújo,FALSE,2002-05-16,24,5,0,Benfica,Portuguese Football Federation
+Group K,Portugal,5,DF,Diogo Dalot,FALSE,1999-03-18,27,35,3,Manchester United,The Football Association
+Group K,Portugal,6,MF,Matheus Nunes,FALSE,1998-08-27,27,20,2,Manchester City,The Football Association
+Group K,Portugal,7,FW,Cristiano Ronaldo,TRUE,1985-02-05,41,228,143,Al-Nassr,Saudi Arabian Football Federation
+Group K,Portugal,8,MF,Bruno Fernandes,FALSE,1994-09-08,31,89,29,Manchester United,The Football Association
+Group K,Portugal,9,FW,Gonçalo Ramos,FALSE,2001-06-20,24,25,10,Paris Saint-Germain,French Football Federation
+Group K,Portugal,10,MF,Bernardo Silva,FALSE,1994-08-10,31,109,14,Manchester City,The Football Association
+Group K,Portugal,11,FW,João Félix,FALSE,1999-11-10,26,54,12,Al-Nassr,Saudi Arabian Football Federation
+Group K,Portugal,12,GK,José Sá,FALSE,1993-01-17,33,5,0,Wolverhampton Wanderers,The Football Association
+Group K,Portugal,13,DF,Renato Veiga,FALSE,2003-07-29,22,13,1,Villarreal,Royal Spanish Football Federation
+Group K,Portugal,14,DF,Gonçalo Inácio,FALSE,2001-08-25,24,22,2,Sporting CP,Portuguese Football Federation
+Group K,Portugal,15,MF,João Neves,FALSE,2004-09-27,21,22,3,Paris Saint-Germain,French Football Federation
+Group K,Portugal,16,FW,Francisco Trincão,FALSE,1999-12-29,26,18,3,Sporting CP,Portuguese Football Federation
+Group K,Portugal,17,FW,Rafael Leão,FALSE,1999-06-10,27,44,5,Milan,Italian Football Federation
+Group K,Portugal,18,FW,Pedro Neto,FALSE,2000-03-09,26,25,3,Chelsea,The Football Association
+Group K,Portugal,19,FW,Gonçalo Guedes,FALSE,1996-11-29,29,34,8,Real Sociedad,Royal Spanish Football Federation
+Group K,Portugal,20,DF,João Cancelo,FALSE,1994-05-27,32,68,12,Barcelona,Royal Spanish Football Federation
+Group K,Portugal,21,MF,Rúben Neves,FALSE,1997-03-13,29,67,1,Al-Hilal,Saudi Arabian Football Federation
+Group K,Portugal,22,GK,Rui Silva,FALSE,1994-02-07,32,3,0,Sporting CP,Portuguese Football Federation
+Group K,Portugal,23,MF,Vitinha,FALSE,2000-02-13,26,38,0,Paris Saint-Germain,French Football Federation
+Group K,Portugal,24,DF,Samú Costa,FALSE,2000-11-27,25,6,0,Mallorca,Royal Spanish Football Federation
+Group K,Portugal,25,DF,Nuno Mendes,FALSE,2002-06-19,23,44,1,Paris Saint-Germain,French Football Federation
+Group K,Portugal,26,FW,Francisco Conceição,FALSE,2002-12-14,23,17,4,Juventus,Italian Football Federation
+Group K,Uzbekistan,1,GK,Utkir Yusupov,FALSE,1991-01-04,35,40,0,Navbahor Namangan,Uzbekistan Football Association
+Group K,Uzbekistan,2,DF,Abdukodir Khusanov,FALSE,2004-02-29,22,27,0,Manchester City,The Football Association
+Group K,Uzbekistan,3,DF,Khojiakbar Alijonov,FALSE,1997-04-19,29,40,2,Pakhtakor,Uzbekistan Football Association
+Group K,Uzbekistan,4,DF,Farrukh Sayfiev,FALSE,1991-01-17,35,46,1,Neftchi Fergana,Uzbekistan Football Association
+Group K,Uzbekistan,5,DF,Rustam Ashurmatov,FALSE,1996-07-07,29,49,1,Esteghlal,Football Federation Islamic Republic of Iran
+Group K,Uzbekistan,6,MF,Akmal Mozgovoy,FALSE,1999-04-02,27,25,1,Pakhtakor,Uzbekistan Football Association
+Group K,Uzbekistan,7,MF,Otabek Shukurov,FALSE,1996-06-22,29,84,9,Baniyas,United Arab Emirates Football Association
+Group K,Uzbekistan,8,MF,Jamshid Iskanderov,FALSE,1993-10-16,32,38,4,Neftchi Fergana,Uzbekistan Football Association
+Group K,Uzbekistan,9,MF,Odiljon Hamrobekov,FALSE,1996-02-13,30,72,1,Tractor,Football Federation Islamic Republic of Iran
+Group K,Uzbekistan,10,MF,Ruslanbek Jiyanov,FALSE,2001-06-05,25,5,0,Navbahor Namangan,Uzbekistan Football Association
+Group K,Uzbekistan,11,MF,Oston Urunov,FALSE,2000-12-19,25,42,10,Persepolis,Football Federation Islamic Republic of Iran
+Group K,Uzbekistan,12,GK,Abduvohid Nematov,FALSE,2001-03-20,25,8,0,Nasaf,Uzbekistan Football Association
+Group K,Uzbekistan,13,DF,Sherzod Nasrullaev,FALSE,1998-07-23,27,31,2,Nasaf,Uzbekistan Football Association
+Group K,Uzbekistan,14,FW,Eldor Shomurodov,TRUE,1995-06-29,30,92,44,İstanbul Başakşehir,Turkish Football Federation
+Group K,Uzbekistan,15,DF,Umar Eshmurodov,FALSE,1992-11-30,33,29,0,Nasaf,Uzbekistan Football Association
+Group K,Uzbekistan,16,GK,Botirali Ergashev,FALSE,1995-06-23,30,2,0,Neftchi Fergana,Uzbekistan Football Association
+Group K,Uzbekistan,17,MF,Dostonbek Khamdamov,FALSE,1996-07-24,29,34,5,Pakhtakor,Uzbekistan Football Association
+Group K,Uzbekistan,18,DF,Abdulla Abdullaev,FALSE,1997-09-01,28,17,0,Dibba,United Arab Emirates Football Association
+Group K,Uzbekistan,19,MF,Azizjon Ganiev,FALSE,1998-02-22,28,19,0,Al Bataeh,United Arab Emirates Football Association
+Group K,Uzbekistan,20,FW,Azizbek Amonov,FALSE,1997-10-30,28,12,2,Dinamo Samarqand,Uzbekistan Football Association
+Group K,Uzbekistan,21,FW,Igor Sergeev,FALSE,1993-04-30,33,83,25,Persepolis,Football Federation Islamic Republic of Iran
+Group K,Uzbekistan,22,MF,Abbosbek Fayzullaev,FALSE,2003-10-03,22,32,9,İstanbul Başakşehir,Turkish Football Federation
+Group K,Uzbekistan,23,MF,Sherzod Esanov,FALSE,2003-02-01,23,1,0,Bukhara,Uzbekistan Football Association
+Group K,Uzbekistan,24,DF,Bekhruz Karimov,FALSE,2007-08-07,18,2,0,Surkhon Termiz,Uzbekistan Football Association
+Group K,Uzbekistan,25,DF,Avazbek Ulmasaliev,FALSE,2000-03-27,26,0,0,AGMK,Uzbekistan Football Association
+Group K,Uzbekistan,26,DF,Jakhongir Urozov,FALSE,2004-01-18,22,4,0,Dinamo Samarqand,Uzbekistan Football Association
+Group L,Croatia,1,GK,Dominik Livaković,FALSE,1995-01-09,31,75,0,Dinamo Zagreb,Croatian Football Federation
+Group L,Croatia,2,DF,Josip Stanišić,FALSE,2000-04-02,26,31,0,Bayern Munich,German Football Association
+Group L,Croatia,3,DF,Marin Pongračić,FALSE,1997-09-11,28,20,0,Fiorentina,Italian Football Federation
+Group L,Croatia,4,DF,Joško Gvardiol,FALSE,2002-01-23,24,48,4,Manchester City,The Football Association
+Group L,Croatia,5,DF,Duje Ćaleta-Car,FALSE,1996-09-17,29,38,1,Real Sociedad,Royal Spanish Football Federation
+Group L,Croatia,6,DF,Josip Šutalo,FALSE,2000-02-28,26,33,0,Ajax,Royal Dutch Football Association
+Group L,Croatia,7,MF,Nikola Moro,FALSE,1998-03-12,28,10,0,Bologna,Italian Football Federation
+Group L,Croatia,8,MF,Mateo Kovačić,FALSE,1994-05-06,32,113,5,Manchester City,The Football Association
+Group L,Croatia,9,FW,Andrej Kramarić,FALSE,1991-06-19,34,116,36,TSG Hoffenheim,German Football Association
+Group L,Croatia,10,MF,Luka Modrić,TRUE,1985-09-09,40,198,29,Milan,Italian Football Federation
+Group L,Croatia,11,FW,Ante Budimir,FALSE,1991-07-22,34,38,6,Osasuna,Royal Spanish Football Federation
+Group L,Croatia,12,GK,Ivor Pandur,FALSE,2000-03-25,26,0,0,Hull City,The Football Association
+Group L,Croatia,13,MF,Nikola Vlašić,FALSE,1997-10-04,28,63,10,Torino,Italian Football Federation
+Group L,Croatia,14,FW,Ivan Perišić,FALSE,1989-02-02,37,154,38,PSV Eindhoven,Royal Dutch Football Association
+Group L,Croatia,15,MF,Mario Pašalić,FALSE,1995-02-09,31,85,12,Atalanta,Italian Football Federation
+Group L,Croatia,16,MF,Martin Baturina,FALSE,2003-02-16,23,19,1,Como,Italian Football Federation
+Group L,Croatia,17,MF,Petar Sučić,FALSE,2003-10-25,22,17,1,Inter Milan,Italian Football Federation
+Group L,Croatia,18,DF,Kristijan Jakić,FALSE,1997-05-14,29,17,2,FC Augsburg,German Football Association
+Group L,Croatia,19,MF,Toni Fruk,FALSE,2001-03-09,25,7,1,Rijeka,Croatian Football Federation
+Group L,Croatia,20,FW,Igor Matanović,FALSE,2003-03-31,23,9,2,SC Freiburg,German Football Association
+Group L,Croatia,21,MF,Luka Sučić,FALSE,2002-09-08,23,21,1,Real Sociedad,Royal Spanish Football Federation
+Group L,Croatia,22,DF,Luka Vušković,FALSE,2007-02-24,19,5,1,Hamburger SV,German Football Association
+Group L,Croatia,23,GK,Dominik Kotarski,FALSE,2000-02-10,26,4,0,Copenhagen,Danish Football Association
+Group L,Croatia,24,FW,Marco Pašalić,FALSE,2000-09-14,25,15,1,Orlando City SC,United States Soccer Federation
+Group L,Croatia,25,DF,Martin Erlić,FALSE,1998-01-24,28,13,1,Midtjylland,Danish Football Association
+Group L,Croatia,26,FW,Petar Musa,FALSE,1998-03-04,28,11,1,FC Dallas,United States Soccer Federation
+Group L,England,1,GK,Jordan Pickford,FALSE,1994-03-07,32,84,0,Everton,The Football Association
+Group L,England,2,DF,Ezri Konsa,FALSE,1997-10-23,28,20,1,Aston Villa,The Football Association
+Group L,England,3,DF,Nico O'Reilly,FALSE,2005-03-21,21,5,0,Manchester City,The Football Association
+Group L,England,4,MF,Declan Rice,FALSE,1999-01-14,27,73,7,Arsenal,The Football Association
+Group L,England,5,DF,John Stones,FALSE,1994-05-28,32,89,3,Manchester City,The Football Association
+Group L,England,6,DF,Marc Guéhi,FALSE,2000-07-13,25,29,1,Manchester City,The Football Association
+Group L,England,7,FW,Bukayo Saka,FALSE,2001-09-05,24,49,14,Arsenal,The Football Association
+Group L,England,8,MF,Elliot Anderson,FALSE,2002-11-06,23,9,0,Nottingham Forest,The Football Association
+Group L,England,9,FW,Harry Kane,TRUE,1993-07-28,32,114,79,Bayern Munich,German Football Association
+Group L,England,10,MF,Jude Bellingham,FALSE,2003-06-29,22,48,6,Real Madrid,Royal Spanish Football Federation
+Group L,England,11,FW,Marcus Rashford,FALSE,1997-10-31,28,72,18,Barcelona,Royal Spanish Football Federation
+Group L,England,12,DF,Trevoh Chalobah,FALSE,1999-07-05,26,1,0,Chelsea,The Football Association
+Group L,England,13,GK,Dean Henderson,FALSE,1997-03-12,29,5,0,Crystal Palace,The Football Association
+Group L,England,14,MF,Jordan Henderson,FALSE,1990-06-17,35,90,3,Brentford,The Football Association
+Group L,England,15,DF,Dan Burn,FALSE,1992-05-09,34,8,0,Newcastle United,The Football Association
+Group L,England,16,MF,Kobbie Mainoo,FALSE,2005-04-19,21,14,0,Manchester United,The Football Association
+Group L,England,17,MF,Morgan Rogers,FALSE,2002-07-26,23,15,1,Aston Villa,The Football Association
+Group L,England,18,FW,Anthony Gordon,FALSE,2001-02-24,25,19,3,Newcastle United,The Football Association
+Group L,England,19,FW,Ollie Watkins,FALSE,1995-12-30,30,22,7,Aston Villa,The Football Association
+Group L,England,20,FW,Noni Madueke,FALSE,2002-03-10,24,11,1,Arsenal,The Football Association
+Group L,England,21,MF,Eberechi Eze,FALSE,1998-06-29,27,17,3,Arsenal,The Football Association
+Group L,England,22,FW,Ivan Toney,FALSE,1996-03-16,30,8,1,Al-Ahli,Saudi Arabian Football Federation
+Group L,England,23,GK,James Trafford,FALSE,2002-10-10,23,2,0,Manchester City,The Football Association
+Group L,England,24,DF,Reece James,FALSE,1999-12-08,26,24,1,Chelsea,The Football Association
+Group L,England,25,DF,Djed Spence,FALSE,2000-08-09,25,6,0,Tottenham Hotspur,The Football Association
+Group L,England,26,DF,Jarell Quansah,FALSE,2003-01-29,23,3,0,Bayer Leverkusen,German Football Association
+Group L,Ghana,1,GK,Lawrence Ati-Zigi,FALSE,1996-11-29,29,29,0,St. Gallen,Swiss Football Association
+Group L,Ghana,2,DF,Alidu Seidu,FALSE,2000-06-04,26,24,1,Rennes,French Football Federation
+Group L,Ghana,3,MF,Caleb Yirenkyi,FALSE,2006-01-15,20,11,1,Nordsjælland,Danish Football Association
+Group L,Ghana,4,DF,Jonas Adjetey,FALSE,2003-12-13,22,10,0,VfL Wolfsburg,German Football Association
+Group L,Ghana,5,MF,Thomas Partey,FALSE,1993-06-13,32,57,15,Villarreal,Royal Spanish Football Federation
+Group L,Ghana,6,DF,Abdul Mumin,FALSE,1998-06-06,28,5,0,Rayo Vallecano,Royal Spanish Football Federation
+Group L,Ghana,7,FW,Abdul Fatawu,FALSE,2004-03-08,22,28,3,Leicester City,The Football Association
+Group L,Ghana,8,MF,Kwasi Sibo,FALSE,1998-06-24,27,8,0,Oviedo,Royal Spanish Football Federation
+Group L,Ghana,9,FW,Jordan Ayew,TRUE,1991-09-11,34,120,34,Leicester City,The Football Association
+Group L,Ghana,10,FW,Brandon Thomas-Asante,FALSE,1998-12-29,27,8,1,Coventry City,The Football Association
+Group L,Ghana,11,MF,Antoine Semenyo,FALSE,2000-01-07,26,34,3,Manchester City,The Football Association
+Group L,Ghana,12,GK,Joseph Anang,FALSE,2000-06-08,26,1,0,St Patrick's Athletic,Football Association of Ireland
+Group L,Ghana,13,FW,Christopher Bonsu Baah,FALSE,2004-12-14,21,9,0,Al-Qadsiah,Saudi Arabian Football Federation
+Group L,Ghana,14,DF,Gideon Mensah,FALSE,1998-07-18,27,40,0,Auxerre,French Football Federation
+Group L,Ghana,15,MF,Elisha Owusu,FALSE,1997-11-07,28,20,0,Auxerre,French Football Federation
+Group L,Ghana,16,GK,Benjamin Asare,FALSE,1992-07-13,33,11,0,Hearts of Oak,Ghana Football Association
+Group L,Ghana,17,DF,Abdul Rahman Baba,FALSE,1994-07-02,31,51,1,PAOK,Hellenic Football Federation
+Group L,Ghana,18,DF,Jerome Opoku,FALSE,1998-10-14,27,11,1,İstanbul Başakşehir,Turkish Football Federation
+Group L,Ghana,19,FW,Iñaki Williams,FALSE,1994-06-15,31,26,2,Athletic Bilbao,Royal Spanish Football Federation
+Group L,Ghana,20,MF,Augustine Boakye,FALSE,2000-11-03,25,0,0,Saint-Étienne,French Football Federation
+Group L,Ghana,21,DF,Kojo Peprah Oppong,FALSE,2004-06-04,22,4,0,Nice,French Football Federation
+Group L,Ghana,22,FW,Kamaldeen Sulemana,FALSE,2002-02-15,24,28,1,Atalanta,Italian Football Federation
+Group L,Ghana,23,DF,Derrick Luckassen,FALSE,1995-07-03,30,1,0,Pafos,Cyprus Football Association
+Group L,Ghana,24,FW,Ernest Nuamah,FALSE,2003-11-01,22,18,4,Lyon,French Football Federation
+Group L,Ghana,25,FW,Prince Kwabena Adu,FALSE,2003-09-23,22,5,0,Viktoria Plzeň,Football Association of the Czech Republic
+Group L,Ghana,26,DF,Marvin Senaya,FALSE,2001-01-28,25,2,0,Auxerre,French Football Federation
+Group L,Panama,1,GK,Luis Mejía,FALSE,1991-03-16,35,56,0,Nacional,Uruguayan Football Association
+Group L,Panama,2,DF,César Blackman,FALSE,1998-04-02,28,40,3,Slovan Bratislava,Slovak Football Association
+Group L,Panama,3,DF,José Córdoba,FALSE,2001-06-03,25,32,1,Norwich City,The Football Association
+Group L,Panama,4,DF,Fidel Escobar,FALSE,1995-01-09,31,99,4,Saprissa,Costa Rican Football Federation
+Group L,Panama,5,DF,Edgardo Fariña,FALSE,2001-10-19,24,18,0,Pari Nizhny Novgorod,Russian Football Union
+Group L,Panama,6,MF,Cristian Martínez,FALSE,1997-02-06,29,66,2,Ironi Kiryat Shmona,Israel Football Association
+Group L,Panama,7,MF,José Luis Rodríguez,FALSE,1998-06-19,27,70,8,Juárez,Mexican Football Federation
+Group L,Panama,8,MF,Adalberto Carrasquilla,FALSE,1998-11-28,27,73,3,Pumas UNAM,Mexican Football Federation
+Group L,Panama,9,FW,Tomás Rodríguez,FALSE,1999-03-09,27,13,4,Saprissa,Costa Rican Football Federation
+Group L,Panama,10,MF,Ismael Díaz,FALSE,1997-05-12,29,57,17,León,Mexican Football Federation
+Group L,Panama,11,MF,Yoel Bárcenas,FALSE,1993-10-23,32,104,10,Mazatlán,Mexican Football Federation
+Group L,Panama,12,GK,César Samudio,FALSE,1994-02-23,32,5,0,Marathón,National Autonomous Federation of Football of Honduras
+Group L,Panama,13,DF,Jiovany Ramos,FALSE,1997-01-26,29,23,2,Puerto Cabello,Venezuelan Football Federation
+Group L,Panama,14,DF,Carlos Harvey,FALSE,2000-02-03,26,28,3,Minnesota United FC,United States Soccer Federation
+Group L,Panama,15,DF,Eric Davis,FALSE,1991-03-31,35,107,9,Plaza Amador,Panamanian Football Federation
+Group L,Panama,16,DF,Andrés Andrade,FALSE,1998-10-16,27,50,1,LASK,Austrian Football Association
+Group L,Panama,17,FW,José Fajardo,FALSE,1993-08-18,32,68,17,Universidad Católica,Ecuadorian Football Federation
+Group L,Panama,18,FW,Cecilio Waterman,FALSE,1991-04-13,35,55,15,Universidad de Concepción,Football Federation of Chile
+Group L,Panama,19,MF,Alberto Quintero,FALSE,1987-12-18,38,141,7,Plaza Amador,Panamanian Football Federation
+Group L,Panama,20,MF,Aníbal Godoy,TRUE,1990-02-10,36,159,4,San Diego FC,United States Soccer Federation
+Group L,Panama,21,MF,César Yanis,FALSE,1996-01-28,30,56,5,Cobresal,Football Federation of Chile
+Group L,Panama,22,GK,Orlando Mosquera,FALSE,1994-12-25,31,48,0,Al-Fayha,Saudi Arabian Football Federation
+Group L,Panama,23,DF,Michael Amir Murillo,FALSE,1996-02-11,30,94,9,Beşiktaş,Turkish Football Federation
+Group L,Panama,24,FW,Azarias Londoño,FALSE,2001-06-21,24,11,0,Universidad Católica,Ecuadorian Football Federation
+Group L,Panama,25,DF,Roderick Miller,FALSE,1992-04-03,34,50,2,Turan Tovuz,Association of Football Federations of Azerbaijan
+Group L,Panama,26,DF,Jorge Gutiérrez,FALSE,1998-09-01,27,18,0,Deportivo La Guaira,Venezuelan Football Federation

@@ -1,0 +1,291 @@
+---
+title: "2026 FIFA World Cup Squads Analysis"
+subtitle: "An investigation of age distributions, birth months, and club league representations of the 1,248 players"
+author: "Antigravity Data Analytics"
+date: "June 19, 2026"
+format:
+  html:
+    theme: flatly
+    css: styles.css
+    toc: true
+    toc-location: left
+    toc-title: "Navigation"
+    self-contained: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,
+  warning = FALSE,
+  message = FALSE,
+  fig.width = 9,
+  fig.height = 6,
+  fig.align = "center"
+)
+
+# Load libraries
+library(tidyverse)
+library(lubridate)
+library(knitr)
+
+# Read the scraped player data
+df <- read_csv("players.csv")
+
+# Define premium theme for ggplot2
+theme_premium <- function() {
+  theme_minimal(base_family = "sans") +
+    theme(
+      plot.title = element_text(family = "sans", face = "bold", size = 15, color = "#0f172a", margin = margin(b = 8)),
+      plot.subtitle = element_text(family = "sans", size = 11, color = "#475569", margin = margin(b = 15)),
+      plot.caption = element_text(family = "sans", size = 8.5, color = "#94a3b8", margin = margin(t = 15)),
+      axis.title = element_text(family = "sans", face = "bold", size = 10, color = "#475569"),
+      axis.text = element_text(family = "sans", size = 9, color = "#64748b"),
+      panel.grid.major = element_line(color = "#f1f5f9"),
+      panel.grid.minor = element_blank(),
+      legend.title = element_text(family = "sans", face = "bold", size = 10, color = "#475569"),
+      legend.text = element_text(family = "sans", size = 9, color = "#64748b"),
+      legend.position = "top",
+      plot.margin = margin(15, 15, 15, 15)
+    )
+}
+```
+
+::: {.card}
+## Overview
+This document conducts a data-driven exploration of the **1,248 players** registered for the **2026 FIFA World Cup** (48 nations, 26 players per squad) using scraped data from Wikipedia. We examine three core questions:
+1. **Age distributions** across the playing positions.
+2. **Relative Age Effect (RAE)** based on birth months.
+3. **National squad strength** measured by representation in the "Big Five" European leagues.
+:::
+
+::: {.card}
+## Question 1: Age Distribution by Position
+
+To explore whether age distributions vary across playing positions, we look at the four major positions: Goalkeepers (GK), Defenders (DF), Midfielders (MF), and Forwards (FW).
+
+```{r position-age-plot}
+# Define distinct premium colors for positions
+pos_colors <- c(
+  "GK" = "#3b82f6",  # Indigo/Blue
+  "DF" = "#10b981",  # Emerald/Teal
+  "MF" = "#f59e0b",  # Amber/Yellow
+  "FW" = "#ef4444"   # Rose/Red
+)
+
+# Order position factor logically from back to front
+df_pos <- df %>%
+  mutate(position = factor(position, levels = c("GK", "DF", "MF", "FW")))
+
+ggplot(df_pos, aes(x = position, y = age, fill = position)) +
+  geom_violin(trim = FALSE, alpha = 0.4, color = NA) +
+  geom_boxplot(width = 0.15, fill = "white", color = "#1e293b", outlier.shape = NA, lwd = 0.7) +
+  geom_jitter(width = 0.1, alpha = 0.12, color = "#0f172a", size = 1.2) +
+  scale_fill_manual(values = pos_colors) +
+  labs(
+    title = "Age Distribution by Playing Position",
+    subtitle = "Goalkeepers are older on average (median 29) compared to forwards and midfielders (median 26)",
+    x = "Position",
+    y = "Age (at start of World Cup)",
+    caption = "Source: Wikipedia 2026 World Cup Squads",
+    fill = "Position"
+  ) +
+  theme_premium() +
+  theme(legend.position = "none")
+```
+
+```{r position-age-summary}
+# Compute summary statistics
+df_pos %>%
+  group_by(position) %>%
+  summarise(
+    Count = n(),
+    `Min Age` = min(age),
+    `Mean Age` = round(mean(age), 1),
+    `Median Age` = median(age),
+    `Max Age` = max(age),
+    `SD Age` = round(sd(age), 1),
+    .groups = "drop"
+  ) %>%
+  kable(caption = "Age Summary Statistics by Position")
+```
+
+### Analysis & Insights
+* **Goalkeepers (GK)** show the highest median and mean age, as well as the widest distribution. GK careers typically extend longer due to lower running/physical output demands and a heavy emphasis on experience and decision-making.
+* **Forwards (FW) and Midfielders (MF)** are clustered tighter around their mid-20s. This reflects the intense athletic demands of these positions, where pace, agility, and high-intensity running peaks in the early-to-mid-20s.
+* **Defenders (DF)** lie in the middle. Central defenders often benefit from experience, keeping their career span slightly longer than high-running wingers/midfielders.
+
+### Visualizing the Extremes: Goalkeepers vs Forwards
+
+To highlight the differences between the two positions with the most contrasting age profiles, we compare Goalkeepers (GK) and Forwards (FW) using a density plot. We overlay a rug plot at the bottom to represent individual players and label the prominent age outliers (the youngest and oldest players in each category).
+
+```{r gk-fw-density}
+# Filter for GK and FW positions
+df_density <- df %>% 
+  filter(position %in% c("GK", "FW")) %>%
+  mutate(position = factor(position, levels = c("GK", "FW")))
+
+# Annotations for outliers
+annotations <- tibble(
+  age = c(18, 43, 18, 41),
+  y_start = c(0.025, 0.015, 0.055, 0.035), # vertically separated to avoid overlap
+  y_end = c(0.001, 0.001, 0.001, 0.001),
+  label = c("Mladen Jurkas\n(GK, 18)", "Craig Gordon\n(GK, 43)", "Kerim Alajbegović\n(FW, 18)", "Cristiano Ronaldo\n(FW, 41)"),
+  position = c("GK", "GK", "FW", "FW")
+)
+
+ggplot(df_density, aes(x = age, fill = position, color = position)) +
+  geom_density(alpha = 0.35, size = 0.8) +
+  geom_rug(aes(color = position), alpha = 0.5, sides = "b") +
+  # Add segment callout lines pointing to the rug
+  geom_segment(
+    data = annotations,
+    aes(x = age, xend = age, y = y_start, yend = y_end),
+    color = "#64748b", linetype = "dashed", size = 0.5, inherit.aes = FALSE
+  ) +
+  # Add labels matching the position fill color
+  geom_label(
+    data = annotations,
+    aes(x = age, y = y_start, label = label, fill = position),
+    color = "white", fontface = "bold", size = 2.8, label.padding = unit(0.2, "lines"), inherit.aes = FALSE
+  ) +
+  scale_fill_manual(values = c("GK" = "#3b82f6", "FW" = "#ef4444")) +
+  scale_color_manual(values = c("GK" = "#3b82f6", "FW" = "#ef4444")) +
+  labs(
+    title = "Age Density Comparison: Goalkeepers vs Forwards",
+    subtitle = "Goalkeeper ages are widely dispersed up to age 43, whereas forwards skew younger and peak sharply at 25",
+    x = "Age (at start of World Cup)",
+    y = "Density",
+    caption = "Source: Wikipedia 2026 World Cup Squads",
+    fill = "Position",
+    color = "Position"
+  ) +
+  theme_premium()
+```
+:::
+
+::: {.card}
+## Club-Level Age Distribution
+
+With 451 unique clubs represented at the tournament, we focus on the **top 10 clubs** that have the highest number of registered players in the 2026 World Cup. Comparing these elite clubs reveals distinct squad building philosophies and age profiles.
+
+```{r club-age-distribution}
+# Identify the top 10 clubs by player count
+top_clubs <- df %>% 
+  group_by(club) %>% 
+  summarise(count = n(), .groups = "drop") %>% 
+  arrange(desc(count)) %>% 
+  head(10) %>% 
+  pull(club)
+
+# Filter player data for these top clubs
+df_clubs <- df %>% 
+  filter(club %in% top_clubs)
+
+# Plot boxplots of age by club, ordered by median age
+ggplot(df_clubs, aes(x = reorder(club, age, FUN = median), y = age)) +
+  geom_boxplot(outlier.shape = NA, fill = "#312e81", color = "#1e1b4b", alpha = 0.5, width = 0.5, size = 0.7) +
+  geom_jitter(width = 0.15, alpha = 0.4, size = 1.8, color = "#4338ca") +
+  coord_flip() +
+  labs(
+    title = "Age Distribution for Top Represented Clubs",
+    subtitle = "Paris Saint-Germain fields the youngest talent pool (median 24) while Al-Hilal relies on veterans (median 29.5)",
+    x = NULL,
+    y = "Age (at start of World Cup)",
+    caption = "Source: Wikipedia 2026 World Cup Squads"
+  ) +
+  theme_premium()
+```
+
+### Analysis & Insights
+* **Paris Saint-Germain (PSG)** features the youngest cohort among the top clubs, with a median age of **24.0 years** and several young prospects. This aligns with their recent recruitment focus on young talent.
+* **Al-Hilal** has the oldest cohort with a median age of **29.5 years** and no players under 26, representing a squad dominated by seasoned veterans.
+* **Bayern Munich** shows the widest age range (from 18 to 40), featuring both young prospects and veteran presence.
+:::
+
+::: {.card}
+## Question 2: Birth Month Distribution (Relative Age Effect)
+
+In youth sports, the **Relative Age Effect (RAE)** describes a phenomenon where children born early in the selection year (often January–March) are physically more mature, receive better coaching, and are thus disproportionately represented in professional sports later in life. We analyze if this effect persists among the 2026 World Cup squads.
+
+```{r birth-month-plot}
+# Extract month names and order them chronologically
+df_months <- df %>%
+  mutate(birth_month = month(birthdate, label = TRUE, abbr = FALSE))
+
+month_counts <- df_months %>%
+  group_by(birth_month) %>%
+  summarise(count = n(), .groups = "drop")
+
+ggplot(month_counts, aes(x = birth_month, y = count)) +
+  geom_col(show.legend = FALSE, width = 0.75, alpha = 0.9, fill = "#4f46e5") +
+  labs(
+    title = "Player Distribution by Month of Birth",
+    subtitle = "A strong Relative Age Effect exists, with twice as many players born in January than in December",
+    x = NULL,
+    y = "Number of Players",
+    caption = "Source: Wikipedia 2026 World Cup Squads"
+  ) +
+  theme_premium() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+```
+
+### Analysis & Insights
+* If births were uniformly distributed, we would expect roughly 104 births per month (1,248 / 12).
+* A clear **Relative Age Effect (RAE)** is often visible in professional soccer, with a higher frequency of player births in **January, February, and March**, and a corresponding drop-off toward **November and December**.
+* This reflects systemic selection skews in youth academies worldwide, where school-year or calendar-year age-grouping gives older kids a physical edge that accumulates into long-term professional advantages.
+:::
+
+::: {.card}
+## Question 3: Elite League Representation (Top 5 European Leagues)
+
+The "Big Five" European leagues represent the pinnacle of club football:
+1. **Premier League** (England)
+2. **La Liga** (Spain)
+3. **Serie A** (Italy)
+4. **Bundesliga** (Germany)
+5. **Ligue 1** (France)
+
+We identify these players based on their club's national association registration and rank the 48 World Cup teams by their elite-league representation.
+
+```{r top-5-ranking}
+# Define the associations matching the Big Five leagues
+top_5_associations <- c(
+  "The Football Association",          # England
+  "Royal Spanish Football Federation", # Spain
+  "Italian Football Federation",       # Italy
+  "German Football Association",        # Germany
+  "French Football Federation"         # France
+)
+
+# Compute representation stats per country
+team_representation <- df %>%
+  group_by(country, group) %>%
+  summarise(
+    total_players = n(),
+    top_5_players = sum(club_association %in% top_5_associations),
+    pct_top_5 = round((top_5_players / total_players) * 100, 1),
+    .groups = "drop"
+  ) %>%
+  arrange(desc(top_5_players), desc(pct_top_5)) %>%
+  mutate(rank = row_number())
+
+# Plot the top teams
+ggplot(team_representation %>% head(20), aes(x = reorder(country, top_5_players), y = top_5_players)) +
+  geom_col(show.legend = FALSE, width = 0.75, alpha = 0.9, fill = "#be185d") +
+  coord_flip() +
+  labs(
+    title = "Top 20 Teams by Elite League Representation",
+    subtitle = "Elite European nations are composed entirely of players playing in the top 5 European leagues",
+    x = NULL,
+    y = "Number of Players (out of 26)",
+    caption = "Source: Wikipedia 2026 World Cup Squads"
+  ) +
+  theme_premium()
+```
+
+
+### Analysis & Insights
+* **European giants** (such as England, France, Spain, Germany) have 100% (or nearly 100%) of their players playing in these top 5 leagues. Notably, England's squad is entirely composed of players playing in England (The Football Association) or other top European leagues.
+* **South American powerhouses** (like Brazil and Argentina) also feature exceptionally high rates of players playing in the Big Five European leagues, reflecting the heavy export of elite South American talent to Europe.
+* Teams with lower representation are typically nations that rely heavily on their strong domestic leagues (e.g., Saudi Arabia, whose squad is fully domestic) or nations with fewer players in Europe's top divisions.
+:::
